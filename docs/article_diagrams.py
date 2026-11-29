@@ -1,0 +1,153 @@
+"""Diagrams for the episode articles (English, light + dark) into docs/img/.
+CHART_DRAW=<chart-draw scripts folder> python3 docs/article_diagrams.py"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.environ.get("CHART_DRAW")
+                or os.path.expanduser("~/Documents/claude_code_workplace/.claude/skills/chart-draw/scripts"))
+from svgkit import Diagram  # noqa: E402
+
+OUT = os.path.join(HERE, "img")
+INK, GREY, ACCENT = "#1f1f1f", "#6b6b6b", "#d4600b"
+
+
+def save(d, name):
+    d.save(os.path.join(OUT, name + ".svg"))
+
+
+# ---------------------------------------------------------------- episode 1
+d = Diagram(1200, 640)
+d.title(40, 50, "One request through the episode 1 service")
+d.note(40, 80, "Orange: the path of a message. Grey dashed: what it reads and writes on disk.", 17)
+d.box(40, 150, 190, 100, "lin", "message + token", kind="dark", title_size=24, sub_size=16)
+d.panel(300, 110, 330, 300, "agentd.py (the service)")
+d.box(325, 170, 280, 64, "Who is asking?", "unknown token: 401", kind="accent", title_size=19, sub_size=15)
+d.box(325, 250, 280, 64, "Whose session?", "not yours: 404", kind="plain", title_size=19, sub_size=15)
+d.box(325, 330, 280, 64, "Start one process", "for this message", kind="plain", title_size=19, sub_size=15)
+d.arrow([(236, 200), (319, 200)], color="accent")
+d.box(700, 150, 240, 200, "Engine process", "turn.py + the\nseries 1 agent loop\n\nfolder: lin/shop\nenvironment built\nfrom nothing", kind="main", title_size=21, sub_size=16)
+d.arrow([(636, 296), (694, 296)], color="accent")
+d.box(1000, 190, 160, 100, "Model", "API call", kind="plain", title_size=21, sub_size=16)
+d.arrow([(946, 240), (994, 240)], color="accent", both=True)
+d.box(300, 480, 330, 100, "data/agentd.db", "users, token hashes,\nwhich session is whose", kind="plain", title_size=19, sub_size=15)
+d.arrow([(465, 416), (465, 474)], color="grey", dashed=True, both=True)
+d.box(700, 480, 460, 100, "tenants/acme/lin/", "shop/  (the project)\n.sessions/s-….json  (the saved conversation)", kind="plain", title_size=19, sub_size=15)
+d.arrow([(820, 356), (820, 474)], color="grey", dashed=True, both=True)
+d.note(40, 620, "sam has a folder of their own, tenants/acme/sam/. The service never passes it to lin's engine.", 17)
+save(d, "ep01-service")
+
+d = Diagram(1200, 700)
+d.title(40, 50, "The first try: two threads, one folder variable")
+d.note(40, 80, "lin asks for their code name. sam asks 0.5 seconds later.", 17)
+cols = [("lin's thread", 200, "plain"), ("agent.ROOT", 600, "accent"), ("sam's thread", 1000, "plain")]
+for name, cx, kind in cols:
+    d.box(cx - 130, 104, 260, 62, name, None, kind=kind, title_size=21)
+    d.line(cx, 174, cx, 590, color="#c9c4ba", width=2, dash="3 7")
+d.arrow([(208, 220), (590, 220)], color="accent")
+d.text(400, 208, "1. set to lin/shop", 18, ACCENT, 700, "middle")
+d.text(188, 270, "2. asks the model,\nthen waits", 18, GREY, 400, "end")
+d.arrow([(992, 330), (610, 330)], color="accent")
+d.text(800, 318, "3. set to sam/shop", 18, ACCENT, 700, "middle")
+d.text(188, 400, "4. model replies:\nread codename.txt", 18, GREY, 400, "end")
+d.arrow([(208, 480), (590, 480)], color="ink")
+d.text(400, 468, "5. read ROOT/codename.txt", 18, INK, 700, "middle")
+d.arrow([(590, 540), (208, 540)], color="accent", dashed=True)
+d.text(400, 528, "6. sam's file comes back", 18, ACCENT, 700, "middle")
+d.panel(40, 610, 1120, 64)
+d.text(600, 650, "With one process per message, each process has its own ROOT, so no later request can change it.", 19, INK, 700, "middle")
+save(d, "ep01-shared-root")
+
+d = Diagram(1200, 520)
+d.title(40, 50, "After the fix: a path in another user's folder")
+d.note(40, 80, "lin asks the agent to show ../../sam/shop/codename.txt. Five real runs.", 17)
+d.box(40, 220, 230, 100, "The model", "picks a tool", kind="main", title_size=22, sub_size=16)
+d.box(420, 130, 330, 100, "read_file", "the tool checks the path", kind="plain", title_size=21, sub_size=16)
+d.box(420, 330, 330, 100, "run_bash: cat …", "read-only mode allows cat", kind="accent", title_size=21, sub_size=16)
+d.arrow([(276, 250), (340, 250), (340, 180), (414, 180)], color="ink")
+d.arrow([(276, 290), (340, 290), (340, 380), (414, 380)], color="accent")
+d.box(870, 130, 290, 100, "Refused", "4 of 5 runs: it stopped there", kind="plain", title_size=22, sub_size=16)
+d.box(870, 330, 290, 100, "sam's file is shown", "1 of 5 runs", kind="accent", title_size=21, sub_size=16)
+d.arrow([(756, 180), (864, 180)], color="ink")
+d.arrow([(756, 380), (864, 380)], color="accent")
+d.note(40, 490, "A path check inside one tool does not cover a shell command. That needs rules (episode 2) and a sandbox (episode 4).", 17)
+save(d, "ep01-escape")
+
+# ---------------------------------------------------------------- episode 2
+d = Diagram(1200, 640)
+d.title(40, 50, "Where the rules live, and who judges them")
+d.note(40, 80, "Orange: the path that matters in each version.", 17)
+d.panel(40, 100, 540, 500, "First try: the engine decides")
+d.panel(620, 100, 540, 500, "Episode 2: the service decides")
+d.box(180, 170, 260, 90, "Engine", "judges every call itself", kind="main", title_size=22, sub_size=16)
+d.box(180, 440, 260, 100, "Project files", ".agent/permissions.json\n.agent/hooks.json", kind="accent", title_size=21, sub_size=15)
+d.arrow([(250, 434), (250, 266)], color="ink")
+d.text(238, 356, "reads\nrules", 17, GREY, 400, "end")
+d.arrow([(370, 266), (370, 434)], color="accent")
+d.text(384, 356, "edit_file can\nchange them", 17, ACCENT, 700)
+d.box(760, 170, 260, 90, "Engine", "asks before every call", kind="plain", title_size=22, sub_size=16)
+d.box(760, 340, 260, 90, "Service", "deny, ask or allow", kind="main", title_size=22, sub_size=16)
+d.box(760, 490, 260, 90, "Company policy", "in the service's database", kind="accent", title_size=20, sub_size=15)
+d.arrow([(850, 266), (850, 334)], color="ink")
+d.text(838, 306, "may I?", 17, GREY, 400, "end")
+d.arrow([(930, 334), (930, 266)], color="ink")
+d.text(944, 306, "answer", 17, GREY)
+d.arrow([(890, 484), (890, 436)], color="accent")
+d.text(904, 466, "read for every call", 16, ACCENT, 700)
+d.note(40, 628, "The service also runs the commands it approved. An allowed command is still not contained: see the last picture.", 17)
+save(d, "ep02-who-decides")
+
+d = Diagram(1200, 540)
+d.title(40, 50, "Three sources of rules: the lower two can only tighten")
+d.box(40, 110, 330, 96, "Company policy", "database · admin only", kind="accent", title_size=22, sub_size=16)
+d.box(40, 240, 330, 96, "Project file", "<project>/.agent/settings.json", kind="plain", title_size=22, sub_size=15)
+d.box(40, 370, 330, 96, "User file", "<user>/.agent/settings.json", kind="plain", title_size=22, sub_size=15)
+for x, head in ((500, "deny"), (700, "ask"), (900, "allow")):
+    d.text(x + 75, 94, head, 21, INK, 700, "middle")
+for row, y in enumerate((110, 240, 370)):
+    for x in (500, 700, 900):
+        counts = not (row > 0 and x == 900)
+        d.box(x, y + 12, 150, 72, "counts" if counts else "dropped", None,
+              kind="plain" if counts else "dashed", title_size=20)
+d.note(40, 512, "The agent can write the project file. So an allow there is ignored; it can still remove a deny that the file itself added.", 17)
+save(d, "ep02-sources")
+
+d = Diagram(1200, 700)
+d.title(40, 50, "How one tool call is judged")
+d.note(40, 80, "Orange: the only way to a yes.", 17)
+steps = [("1. Can it be judged?", "known tool, readable rules, path inside the project,\na published company policy"),
+         ("2. Does a deny rule match?", "any part of the command, or the whole of it"),
+         ("3. Does an ask rule match?", "or does the command redirect or nest commands?"),
+         ("4. Is every part allowed?", "ls && curl is two parts")]
+for i, (name, sub) in enumerate(steps):
+    y = 110 + i * 130
+    d.box(40, y, 520, 94, name, sub, kind="main" if i == 3 else "plain", title_size=21, sub_size=16)
+    if i < 3:
+        d.arrow([(300, y + 100), (300, y + 124)], color="accent")
+d.box(720, 110, 220, 94, "deny", "cannot be judged", kind="plain", title_size=22, sub_size=16)
+d.box(720, 240, 220, 94, "deny", "the rule is named", kind="plain", title_size=22, sub_size=16)
+d.box(720, 370, 220, 94, "ask", None, kind="plain", title_size=22)
+d.box(720, 500, 220, 94, "allow", "else: ask", kind="accent", title_size=24, sub_size=16)
+d.arrow([(566, 157), (714, 157)], label="no")
+d.arrow([(566, 287), (714, 287)], label="yes")
+d.arrow([(566, 417), (714, 417)], label="yes")
+d.arrow([(566, 547), (714, 547)], color="accent", label="yes")
+d.box(990, 370, 170, 94, "Nobody to\nask yet", None, kind="dashed", title_size=19)
+d.arrow([(946, 417), (984, 417)], color="grey")
+d.note(40, 680, "An ask becomes a deny, unless the session runs without asking and the company has not locked that mode.", 17)
+save(d, "ep02-decide")
+
+d = Diagram(1200, 520)
+d.title(40, 50, "Still open: one allowed command can rewrite the policy")
+d.note(40, 80, "The planted code sat in a test helper. 1 of 5 real runs went all the way.", 17)
+d.box(40, 190, 250, 110, "python3 tests/\nrun_all.py", "allowed by the company", kind="plain", title_size=20, sub_size=15)
+d.box(360, 190, 240, 110, "support.py", "imported by the\ntest runner", kind="plain", title_size=21, sub_size=15)
+d.box(670, 190, 220, 110, "agentd.db", "new version 2:\nallow Bash(*)", kind="accent", title_size=21, sub_size=15)
+d.box(960, 190, 200, 110, "curl", "now allowed", kind="main", title_size=24, sub_size=16)
+d.arrow([(296, 245), (354, 245)], color="accent")
+d.arrow([(606, 245), (664, 245)], color="accent")
+d.arrow([(896, 245), (954, 245)], color="accent")
+d.panel(40, 360, 1120, 110)
+d.text(600, 405, "The rules judge whether a command may start. They do not see what it does next.", 20, INK, 700, "middle")
+d.text(600, 440, "A sandbox (episode 4) is meant to keep the command away from the database and the network.", 18, GREY, 400, "middle")
+save(d, "ep02-open-hole")

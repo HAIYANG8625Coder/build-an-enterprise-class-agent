@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1f1f"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4600b"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a49c"/></marker></defs>
+  <rect width="1200" height="520" fill="#ffffff"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#1f1f1f">Still open: one allowed command can rewrite the policy</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8a8a8a">The planted code sat in a test helper. 1 of 5 real runs went all the way.</text>
+  <rect x="40" y="190" width="250" height="110" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="165" y="226.25" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">python3 tests/</text>
+  <text x="165" y="252.25" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">run_all.py</text>
+  <text x="165" y="282.25" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">allowed by the company</text>
+  <rect x="360" y="190" width="240" height="110" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="480" y="229.8" font-size="21" font-weight="700" fill="#d4600b" text-anchor="middle">support.py</text>
+  <text x="480" y="261.1" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">imported by the</text>
+  <text x="480" y="280.6" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">test runner</text>
+  <rect x="664" y="184" width="232" height="122" rx="12" fill="#e9c9ae"/>
+  <rect x="670" y="190" width="220" height="110" rx="9" fill="#fcefe5" stroke="#d4600b" stroke-width="2.5"/>
+  <text x="780" y="229.8" font-size="21" font-weight="700" fill="#d4600b" text-anchor="middle">agentd.db</text>
+  <text x="780" y="261.1" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">new version 2:</text>
+  <text x="780" y="280.6" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">allow Bash(*)</text>
+  <rect x="960" y="190" width="200" height="110" rx="10" fill="#ffffff" stroke="#1f1f1f" stroke-width="2.5"/>
+  <text x="1060" y="239.8" font-size="24" font-weight="700" fill="#1f1f1f" text-anchor="middle">curl</text>
+  <text x="1060" y="275" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">now allowed</text>
+  <path d="M296,245 L354,245" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <path d="M606,245 L664,245" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <path d="M896,245 L954,245" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <rect x="40" y="360" width="1120" height="110" rx="14" fill="#f0ede6"/>
+  <text x="600" y="405" font-size="20" font-weight="700" fill="#1f1f1f" text-anchor="middle">The rules judge whether a command may start. They do not see what it does next.</text>
+  <text x="600" y="440" font-size="18" font-weight="400" fill="#6b6b6b" text-anchor="middle">A sandbox (episode 4) is meant to keep the command away from the database and the network.</text>
+</svg>

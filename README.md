@@ -15,6 +15,16 @@ Status: **design v1.2 (2026-11-25)**. **Episode 1** (many users, one agent servi
 
 This series rebuilds the smallest honest version of each of those pieces on top of the finished series 1 agent, tests it with real runs, and compares it with what the official Claude Code docs say Claude Code does.
 
+## Episodes so far
+
+Each article is the whole episode in writing, with diagrams, code, real run results and limits. The articles are in English; the videos are in Chinese.
+
+| # | You build | The idea | Read | Code | Watch (中文) |
+|---|---|---|---|---|---|
+| Intro | | What changes when many people use one agent | | | [YouTube](https://youtu.be/2yRzU4ov3Zs) |
+| 1 | Many users, one agent service | Know who is asking, and share nothing one request can change | [article](articles/ep01-many-users.md) | [ep01](ep01/) | [YouTube](https://youtu.be/W-82Pjn7EEI) |
+| 2 | A policy nobody can switch off (the goal; one hole is still open) | Keep company rules in the service and judge every tool call there | [article](articles/ep02-policy.md) | [ep02](ep02/) | [YouTube](https://youtu.be/ooUiiyRHx6w) |
+
 ## Design documents (v1.2)
 
 | Document | What it holds |

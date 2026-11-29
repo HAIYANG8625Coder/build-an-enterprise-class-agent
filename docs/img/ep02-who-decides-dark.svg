@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ece8e1"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0883e"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6f6a63"/></marker></defs>
+  <rect width="1200" height="640" fill="#0d1117"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#ece8e1">Where the rules live, and who judges them</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8f8a82">Orange: the path that matters in each version.</text>
+  <rect x="40" y="100" width="540" height="500" rx="14" fill="#1c1a17"/>
+  <text x="310" y="138" font-size="17" font-weight="700" fill="#ece8e1" text-anchor="middle">First try: the engine decides</text>
+  <rect x="620" y="100" width="540" height="500" rx="14" fill="#1c1a17"/>
+  <text x="890" y="138" font-size="17" font-weight="700" fill="#ece8e1" text-anchor="middle">Episode 2: the service decides</text>
+  <rect x="180" y="170" width="260" height="90" rx="10" fill="#2a2723" stroke="#ece8e1" stroke-width="2.5"/>
+  <text x="310" y="209.2" font-size="22" font-weight="700" fill="#ece8e1" text-anchor="middle">Engine</text>
+  <text x="310" y="241.8" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">judges every call itself</text>
+  <rect x="174" y="434" width="272" height="112" rx="12" fill="#6b4024"/>
+  <rect x="180" y="440" width="260" height="100" rx="9" fill="#3d2616" stroke="#f0883e" stroke-width="2.5"/>
+  <text x="310" y="474.8" font-size="21" font-weight="700" fill="#f0883e" text-anchor="middle">Project files</text>
+  <text x="310" y="506.1" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">.agent/permissions.json</text>
+  <text x="310" y="525.6" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">.agent/hooks.json</text>
+  <path d="M250,434 L250,266" fill="none" stroke="#ece8e1" stroke-width="2" marker-end="url(#aink)"/>
+  <text x="238" y="356" font-size="17" font-weight="400" fill="#aca69d" text-anchor="end">reads</text>
+  <text x="238" y="378.1" font-size="17" font-weight="400" fill="#aca69d" text-anchor="end">rules</text>
+  <path d="M370,266 L370,434" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <text x="384" y="356" font-size="17" font-weight="700" fill="#f0883e">edit_file can</text>
+  <text x="384" y="378.1" font-size="17" font-weight="700" fill="#f0883e">change them</text>
+  <rect x="760" y="170" width="260" height="90" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="890" y="209.2" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">Engine</text>
+  <text x="890" y="241.8" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">asks before every call</text>
+  <rect x="760" y="340" width="260" height="90" rx="10" fill="#2a2723" stroke="#ece8e1" stroke-width="2.5"/>
+  <text x="890" y="379.2" font-size="22" font-weight="700" fill="#ece8e1" text-anchor="middle">Service</text>
+  <text x="890" y="411.8" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">deny, ask or allow</text>
+  <rect x="754" y="484" width="272" height="102" rx="12" fill="#6b4024"/>
+  <rect x="760" y="490" width="260" height="90" rx="9" fill="#3d2616" stroke="#f0883e" stroke-width="2.5"/>
+  <text x="890" y="529.25" font-size="20" font-weight="700" fill="#f0883e" text-anchor="middle">Company policy</text>
+  <text x="890" y="559.25" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">in the service's database</text>
+  <path d="M850,266 L850,334" fill="none" stroke="#ece8e1" stroke-width="2" marker-end="url(#aink)"/>
+  <text x="838" y="306" font-size="17" font-weight="400" fill="#aca69d" text-anchor="end">may I?</text>
+  <path d="M930,334 L930,266" fill="none" stroke="#ece8e1" stroke-width="2" marker-end="url(#aink)"/>
+  <text x="944" y="306" font-size="17" font-weight="400" fill="#aca69d">answer</text>
+  <path d="M890,484 L890,436" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <text x="904" y="466" font-size="16" font-weight="700" fill="#f0883e">read for every call</text>
+  <text x="40" y="628" font-size="17" font-weight="400" fill="#8f8a82">The service also runs the commands it approved. An allowed command is still not contained: see the last picture.</text>
+</svg>

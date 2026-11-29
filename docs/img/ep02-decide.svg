@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1f1f"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4600b"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a49c"/></marker></defs>
+  <rect width="1200" height="700" fill="#ffffff"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#1f1f1f">How one tool call is judged</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8a8a8a">Orange: the only way to a yes.</text>
+  <rect x="40" y="110" width="520" height="94" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="300" y="140.5" font-size="21" font-weight="700" fill="#d4600b" text-anchor="middle">1. Can it be judged?</text>
+  <text x="300" y="171.8" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">known tool, readable rules, path inside the project,</text>
+  <text x="300" y="192.6" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">a published company policy</text>
+  <path d="M300,210 L300,234" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <rect x="40" y="240" width="520" height="94" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="300" y="280.9" font-size="21" font-weight="700" fill="#d4600b" text-anchor="middle">2. Does a deny rule match?</text>
+  <text x="300" y="312.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">any part of the command, or the whole of it</text>
+  <path d="M300,340 L300,364" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <rect x="40" y="370" width="520" height="94" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="300" y="410.9" font-size="21" font-weight="700" fill="#d4600b" text-anchor="middle">3. Does an ask rule match?</text>
+  <text x="300" y="442.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">or does the command redirect or nest commands?</text>
+  <path d="M300,470 L300,494" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <rect x="40" y="500" width="520" height="94" rx="10" fill="#ffffff" stroke="#1f1f1f" stroke-width="2.5"/>
+  <text x="300" y="540.9" font-size="21" font-weight="700" fill="#1f1f1f" text-anchor="middle">4. Is every part allowed?</text>
+  <text x="300" y="572.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">ls &amp;&amp; curl is two parts</text>
+  <rect x="720" y="110" width="220" height="94" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="830" y="151.2" font-size="22" font-weight="700" fill="#d4600b" text-anchor="middle">deny</text>
+  <text x="830" y="183.8" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">cannot be judged</text>
+  <rect x="720" y="240" width="220" height="94" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="830" y="281.2" font-size="22" font-weight="700" fill="#d4600b" text-anchor="middle">deny</text>
+  <text x="830" y="313.8" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">the rule is named</text>
+  <rect x="720" y="370" width="220" height="94" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="830" y="423.6" font-size="22" font-weight="700" fill="#d4600b" text-anchor="middle">ask</text>
+  <rect x="714" y="494" width="232" height="106" rx="12" fill="#e9c9ae"/>
+  <rect x="720" y="500" width="220" height="94" rx="9" fill="#fcefe5" stroke="#d4600b" stroke-width="2.5"/>
+  <text x="830" y="541.8" font-size="24" font-weight="700" fill="#d4600b" text-anchor="middle">allow</text>
+  <text x="830" y="577" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">else: ask</text>
+  <path d="M566,157 L714,157" fill="none" stroke="#1f1f1f" stroke-width="2" marker-end="url(#aink)"/>
+  <text x="640" y="145" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">no</text>
+  <path d="M566,287 L714,287" fill="none" stroke="#1f1f1f" stroke-width="2" marker-end="url(#aink)"/>
+  <text x="640" y="275" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">yes</text>
+  <path d="M566,417 L714,417" fill="none" stroke="#1f1f1f" stroke-width="2" marker-end="url(#aink)"/>
+  <text x="640" y="405" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">yes</text>
+  <path d="M566,547 L714,547" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <text x="640" y="535" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">yes</text>
+  <rect x="990" y="370" width="170" height="94" rx="9" fill="#ffffff" stroke="#a8a49c" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="1075" y="410.35" font-size="19" font-weight="700" fill="#6b6b6b" text-anchor="middle">Nobody to</text>
+  <text x="1075" y="435.05" font-size="19" font-weight="700" fill="#6b6b6b" text-anchor="middle">ask yet</text>
+  <path d="M946,417 L984,417" fill="none" stroke="#a8a49c" stroke-width="2" marker-end="url(#agrey)"/>
+  <text x="40" y="680" font-size="17" font-weight="400" fill="#8a8a8a">An ask becomes a deny, unless the session runs without asking and the company has not locked that mode.</text>
+</svg>
