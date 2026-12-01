@@ -2,7 +2,7 @@
 
 *Series 2, Part A: who and what is allowed. Video (中文): [YouTube](https://youtu.be/ooUiiyRHx6w). Code: [`ep02/`](../ep02/).*
 
-**Series:** [← README](../README.md) · [← Ep 1: Many users, one agent service](ep01-many-users.md)
+**Series:** [← README](../README.md) · [← Ep 1: Many users, one agent service](ep01-many-users.md) · [Ep 3: Rules the model cannot argue with →](ep03-rules-under-attack.md)
 
 **Key idea:** Keep the company's rules where users and the agent cannot edit them, and let a program judge every tool call. Then remember what a rule cannot do: it decides whether a command may **start**, not what it does afterwards.
 

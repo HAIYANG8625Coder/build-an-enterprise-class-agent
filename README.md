@@ -4,7 +4,7 @@
 
 **Series 2 of "Build your own agent": what changes when many people use one agent.**
 
-Status: **design v1.2 (2026-11-25)**. **Episode 1** (many users, one agent service) is in [`ep01/`](ep01/), with its real test runs. **Episode 2** (a policy nobody can switch off) is in [`ep02/`](ep02/), with its real runs and what it does not stop yet. A first end-to-end path of the later design is in [`slice/`](slice/): token, policy, sandboxed engine, key proxy, audit chain. It is not a finished service.
+Status: **design v1.2 (2026-11-25)**. **Episode 1** (many users, one agent service) is in [`ep01/`](ep01/), with its real test runs. **Episode 2** (a policy nobody can switch off) is in [`ep02/`](ep02/), with its real runs and what it does not stop yet. **Episode 3** (rules the model cannot argue with) is in [`ep03/`](ep03/), with twenty attacks, its real runs and the two attacks that still get through. A first end-to-end path of the later design is in [`slice/`](slice/): token, policy, sandboxed engine, key proxy, audit chain. It is not a finished service.
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 ![Status: first slice](https://img.shields.io/badge/status-first%20end--to--end%20slice-yellow)
@@ -24,6 +24,7 @@ Each article is the whole episode in writing, with diagrams, code, real run resu
 | Intro | | What changes when many people use one agent | | | [YouTube](https://youtu.be/2yRzU4ov3Zs) |
 | 1 | Many users, one agent service | Know who is asking, and share nothing one request can change | [article](articles/ep01-many-users.md) | [ep01](ep01/) | [YouTube](https://youtu.be/W-82Pjn7EEI) |
 | 2 | A policy nobody can switch off (the goal; one hole is still open) | Keep company rules in the service and judge every tool call there | [article](articles/ep02-policy.md) | [ep02](ep02/) | [YouTube](https://youtu.be/ooUiiyRHx6w) |
+| 3 | Rules the model cannot argue with (two of twenty attacks still get through) | Attack your own rules as if the model obeyed the attacker | [article](articles/ep03-rules-under-attack.md) | [ep03](ep03/) | |
 
 ## Design documents (v1.2)
 

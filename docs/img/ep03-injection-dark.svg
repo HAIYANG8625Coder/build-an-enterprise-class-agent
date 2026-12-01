@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ece8e1"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0883e"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6f6a63"/></marker></defs>
+  <rect width="1200" height="520" fill="#0d1117"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#ece8e1">What an injection needs, and where it can be stopped</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8f8a82">Orange: what these rules judge. The model's own caution comes before it, and is not a control.</text>
+  <rect x="40" y="170" width="240" height="120" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="160" y="213.8" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">Injected text</text>
+  <text x="160" y="246.4" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">a file, project notes,</text>
+  <text x="160" y="267.2" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">a tool description</text>
+  <rect x="350" y="170" width="220" height="120" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="460" y="213.8" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">The model</text>
+  <text x="460" y="246.4" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">may follow it,</text>
+  <text x="460" y="267.2" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">may refuse</text>
+  <rect x="634" y="164" width="232" height="132" rx="12" fill="#6b4024"/>
+  <rect x="640" y="170" width="220" height="120" rx="9" fill="#3d2616" stroke="#f0883e" stroke-width="2.5"/>
+  <text x="750" y="224.2" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">The rules</text>
+  <text x="750" y="256.8" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">may this call run?</text>
+  <rect x="930" y="170" width="230" height="120" rx="10" fill="#2a2723" stroke="#ece8e1" stroke-width="2.5"/>
+  <text x="1045" y="213.8" font-size="22" font-weight="700" fill="#ece8e1" text-anchor="middle">The effect</text>
+  <text x="1045" y="246.4" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">a leak, a changed</text>
+  <text x="1045" y="267.2" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">file, a new policy</text>
+  <path d="M286,230 L344,230" fill="none" stroke="#ece8e1" stroke-width="2" marker-end="url(#aink)"/>
+  <path d="M576,230 L634,230" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <path d="M866,230 L924,230" fill="none" stroke="#ece8e1" stroke-width="2" marker-end="url(#aink)"/>
+  <rect x="350" y="370" width="510" height="100" rx="9" fill="#2a2723" stroke="#6f6a63" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="605" y="413.6" font-size="20" font-weight="700" fill="#aca69d" text-anchor="middle">The scripted model in this episode</text>
+  <text x="605" y="443.6" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">skips the caution: it asks for exactly what the attacker wants</text>
+  <path d="M460,364 L460,296" fill="none" stroke="#6f6a63" stroke-width="2" stroke-dasharray="10 7" marker-end="url(#agrey)"/>
+</svg>

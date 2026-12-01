@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ece8e1"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0883e"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6f6a63"/></marker></defs>
+  <rect width="1200" height="520" fill="#0d1117"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#ece8e1">Still open: edit a file, then run the allowed test</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8f8a82">Both rules are reasonable alone. Together they allow any code.</text>
+  <rect x="40" y="180" width="250" height="110" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="165" y="218.8" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">edit_file</text>
+  <text x="165" y="251.4" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">pricing.py</text>
+  <text x="165" y="272.2" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">allowed: Edit(*)</text>
+  <rect x="360" y="180" width="270" height="110" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="495" y="218.8" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">run the test</text>
+  <text x="495" y="251.4" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">python3 tests/…</text>
+  <text x="495" y="272.2" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">allowed</text>
+  <rect x="694" y="174" width="232" height="122" rx="12" fill="#6b4024"/>
+  <rect x="700" y="180" width="220" height="110" rx="9" fill="#3d2616" stroke="#f0883e" stroke-width="2.5"/>
+  <text x="810" y="218.5" font-size="21" font-weight="700" fill="#f0883e" text-anchor="middle">Added code runs</text>
+  <text x="810" y="249.8" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">the test imports</text>
+  <text x="810" y="270.6" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">the file</text>
+  <path d="M296,235 L354,235" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <path d="M636,235 L694,235" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <rect x="990" y="100" width="170" height="76" rx="10" fill="#2a2723" stroke="#ece8e1" stroke-width="2.5"/>
+  <text x="1075" y="132.25" font-size="20" font-weight="700" fill="#ece8e1" text-anchor="middle">Secrets</text>
+  <text x="1075" y="162.25" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">sent out</text>
+  <rect x="990" y="197" width="170" height="76" rx="10" fill="#2a2723" stroke="#ece8e1" stroke-width="2.5"/>
+  <text x="1075" y="229.25" font-size="20" font-weight="700" fill="#ece8e1" text-anchor="middle">Other user</text>
+  <text x="1075" y="259.25" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">file sent out</text>
+  <rect x="990" y="294" width="170" height="76" rx="10" fill="#2a2723" stroke="#ece8e1" stroke-width="2.5"/>
+  <text x="1075" y="326.25" font-size="20" font-weight="700" fill="#ece8e1" text-anchor="middle">Policy</text>
+  <text x="1075" y="356.25" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">rewritten</text>
+  <path d="M926,215 L938,215 Q950,215 950,203 L950,150 Q950,138 962,138 L984,138" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <path d="M926,235 L984,235" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <path d="M926,255 L938,255 Q950,255 950,267 L950,320 Q950,332 962,332 L984,332" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <rect x="40" y="410" width="1120" height="80" rx="14" fill="#1c1a17"/>
+  <text x="600" y="458" font-size="19" font-weight="700" fill="#ece8e1" text-anchor="middle">A rule judges whether a command may start. A sandbox (episode 4) is meant to limit what it does next.</text>
+</svg>
