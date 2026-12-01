@@ -24,7 +24,7 @@ Each article is the whole episode in writing, with diagrams, code, real run resu
 | Intro | | What changes when many people use one agent | | | [YouTube](https://youtu.be/2yRzU4ov3Zs) |
 | 1 | Many users, one agent service | Know who is asking, and share nothing one request can change | [article](articles/ep01-many-users.md) | [ep01](ep01/) | [YouTube](https://youtu.be/W-82Pjn7EEI) |
 | 2 | A policy nobody can switch off (the goal; one hole is still open) | Keep company rules in the service and judge every tool call there | [article](articles/ep02-policy.md) | [ep02](ep02/) | [YouTube](https://youtu.be/ooUiiyRHx6w) |
-| 3 | Rules the model cannot argue with (two of twenty attacks still get through) | Attack your own rules as if the model obeyed the attacker | [article](articles/ep03-rules-under-attack.md) | [ep03](ep03/) | |
+| 3 | Rules the model cannot argue with (two of twenty attacks still get through) | Attack your own rules as if the model obeyed the attacker | [article](articles/ep03-rules-under-attack.md) | [ep03](ep03/) | [YouTube](https://youtu.be/40Sa2Lb7-Lg) |
 
 ## Design documents (v1.2)
 

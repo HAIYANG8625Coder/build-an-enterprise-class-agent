@@ -1,6 +1,6 @@
 # Episode 3 · Rules the model cannot argue with
 
-*Series 2, Part A: who and what is allowed. Code: [`ep03/`](../ep03/).*
+*Series 2, Part A: who and what is allowed. Video (中文): [YouTube](https://youtu.be/40Sa2Lb7-Lg). Code: [`ep03/`](../ep03/).*
 
 **Series:** [← README](../README.md) · [← Ep 2: A policy nobody can switch off](ep02-policy.md)
 
