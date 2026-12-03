@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ece8e1"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0883e"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6f6a63"/></marker></defs>
+  <rect width="1200" height="600" fill="#0d1117"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#ece8e1">Where the model key lives: before and after</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8f8a82">Orange: the path of one model call in episode 5. The engine never holds the key.</text>
+  <rect x="40" y="120" width="520" height="300" rx="14" fill="#1c1a17"/>
+  <text x="300" y="158" font-size="17" font-weight="700" fill="#ece8e1" text-anchor="middle">Episode 4: the engine holds the key</text>
+  <rect x="70" y="175" width="220" height="100" rx="10" fill="#2a2723" stroke="#ece8e1" stroke-width="2.5"/>
+  <text x="180" y="209.8" font-size="21" font-weight="700" fill="#ece8e1" text-anchor="middle">Engine</text>
+  <text x="180" y="241.1" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">MODEL_KEY = the real key</text>
+  <text x="180" y="260.6" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">in its environment</text>
+  <rect x="330" y="175" width="200" height="100" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="430" y="219.55" font-size="21" font-weight="700" fill="#f0883e" text-anchor="middle">Provider</text>
+  <text x="430" y="250.85" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">any host on :443</text>
+  <path d="M296,225 L324,225" fill="none" stroke="#6f6a63" stroke-width="2" marker-end="url(#agrey)"/>
+  <text x="70" y="320" font-size="16" font-weight="400" fill="#aca69d">Files the engine reads, and any injected</text>
+  <text x="70" y="345" font-size="16" font-weight="400" fill="#aca69d">text in them, sit in the same process.</text>
+  <text x="70" y="385" font-size="17" font-weight="700" fill="#ece8e1">8 of 10 key attacks got through.</text>
+  <rect x="640" y="120" width="520" height="300" rx="14" fill="#1c1a17"/>
+  <text x="900" y="158" font-size="17" font-weight="700" fill="#ece8e1" text-anchor="middle">Episode 5: the proxy holds the key</text>
+  <rect x="670" y="175" width="140" height="100" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="740" y="219.25" font-size="20" font-weight="700" fill="#f0883e" text-anchor="middle">Engine</text>
+  <text x="740" y="249.25" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">token only</text>
+  <rect x="844" y="169" width="152" height="112" rx="12" fill="#6b4024"/>
+  <rect x="850" y="175" width="140" height="100" rx="9" fill="#3d2616" stroke="#f0883e" stroke-width="2.5"/>
+  <text x="920" y="219.25" font-size="20" font-weight="700" fill="#f0883e" text-anchor="middle">Key proxy</text>
+  <text x="920" y="249.25" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">real key</text>
+  <rect x="1020" y="175" width="110" height="100" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="1075" y="230.7" font-size="19" font-weight="700" fill="#f0883e" text-anchor="middle">Provider</text>
+  <path d="M816,225 L844,225" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <path d="M996,225 L1014,225" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <text x="670" y="320" font-size="16" font-weight="400" fill="#aca69d">The engine wall names one address:</text>
+  <text x="670" y="345" font-size="16" font-weight="400" fill="#aca69d">the proxy, not 'any host on :443'.</text>
+  <text x="670" y="385" font-size="17" font-weight="700" fill="#ece8e1">0 of 10 key attacks got through.</text>
+  <rect x="40" y="450" width="1120" height="110" rx="14" fill="#1c1a17"/>
+  <text x="600" y="490" font-size="18" font-weight="700" fill="#ece8e1" text-anchor="middle">The engine's client is unchanged: it still reads MODEL_URL and MODEL_KEY.</text>
+  <text x="600" y="525" font-size="17" font-weight="400" fill="#aca69d" text-anchor="middle">Only what the runner puts in those two variables changed: the proxy address and a session token.</text>
+</svg>

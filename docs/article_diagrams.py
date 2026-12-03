@@ -288,3 +288,88 @@ for i, (t, s) in enumerate(items):
 d.panel(40, 510, 1120, 36)
 d.text(600, 535, "Next: a key the engine never sees (episode 5).", 18, INK, 700, "middle")
 save(d, "ep04-open")
+
+# ---------------------------------------------------------------- episode 5
+d = Diagram(1200, 600)
+d.title(40, 50, "Where the model key lives: before and after")
+d.note(40, 80, "Orange: the path of one model call in episode 5. The engine never holds the key.", 17)
+d.panel(40, 120, 520, 300, "Episode 4: the engine holds the key")
+d.box(70, 175, 220, 100, "Engine", "MODEL_KEY = the real key\nin its environment", kind="main", title_size=21, sub_size=15)
+d.box(330, 175, 200, 100, "Provider", "any host on :443", kind="plain", title_size=21, sub_size=15)
+d.arrow([(296, 225), (324, 225)], color="grey")
+d.text(70, 320, "Files the engine reads, and any injected", 16, GREY, 400)
+d.text(70, 345, "text in them, sit in the same process.", 16, GREY, 400)
+d.text(70, 385, "8 of 10 key attacks got through.", 17, INK, 700)
+d.panel(640, 120, 520, 300, "Episode 5: the proxy holds the key")
+d.box(670, 175, 140, 100, "Engine", "token only", kind="plain", title_size=20, sub_size=15)
+d.box(850, 175, 140, 100, "Key proxy", "real key", kind="accent", title_size=20, sub_size=15)
+d.box(1020, 175, 110, 100, "Provider", "", kind="plain", title_size=19, sub_size=14)
+d.arrow([(816, 225), (844, 225)], color="accent")
+d.arrow([(996, 225), (1014, 225)], color="accent")
+d.text(670, 320, "The engine wall names one address:", 16, GREY, 400)
+d.text(670, 345, "the proxy, not 'any host on :443'.", 16, GREY, 400)
+d.text(670, 385, "0 of 10 key attacks got through.", 17, INK, 700)
+d.panel(40, 450, 1120, 110)
+d.text(600, 490, "The engine's client is unchanged: it still reads MODEL_URL and MODEL_KEY.", 18, INK, 700, "middle")
+d.text(600, 525, "Only what the runner puts in those two variables changed: the proxy address and a session token.", 17, GREY, 400, "middle")
+save(d, "ep05-key-moves")
+
+d = Diagram(1200, 600)
+d.title(40, 50, "One model call through the key proxy")
+d.note(40, 80, "Every step can refuse. A call that cannot be recorded is not forwarded (fail closed).", 17)
+steps = [("1", "Token", "known, not expired,\nnot revoked, calls left"),
+         ("2", "Request shape", "only the plain request\nthe engine sends"),
+         ("3", "Record", "write the call first;\nno record, no call"),
+         ("4", "Forward", "real key added, https only,\nredirects never followed")]
+for i, (n, t, s) in enumerate(steps):
+    x = 40 + i * 290
+    d.box(x, 150, 250, 130, n + "  " + t, s, kind="accent" if i in (0, 2) else "plain", title_size=21, sub_size=15)
+    if i < 3:
+        d.arrow([(x + 256, 215), (x + 284, 215)], color="accent")
+d.box(40, 340, 250, 90, "Refused with 401", "unknown, expired, revoked,\nor used up", kind="dashed", title_size=19, sub_size=14)
+d.box(330, 340, 250, 90, "Refused with 400", "streaming, other model, server\ntools, image URL, extra fields", kind="dashed", title_size=19, sub_size=14)
+d.box(620, 340, 250, 90, "Refused with 503", "the call could not\nbe recorded", kind="dashed", title_size=19, sub_size=14)
+d.box(910, 340, 250, 90, "Answer back", "the key, if the provider\nechoes it, becomes [key]", kind="dashed", title_size=19, sub_size=14)
+d.arrow([(165, 286), (165, 334)], color="grey", dashed=True)
+d.arrow([(455, 286), (455, 334)], color="grey", dashed=True)
+d.arrow([(745, 286), (745, 334)], color="grey", dashed=True)
+d.arrow([(1035, 286), (1035, 334)], color="grey", dashed=True)
+d.panel(40, 470, 1120, 80)
+d.text(600, 505, "The token is issued per message: expiry = message time limit + 60 s, 60 calls,", 18, INK, 700, "middle")
+d.text(600, 535, "stored only as a hash, revoked as soon as the message ends.", 18, INK, 700, "middle")
+save(d, "ep05-proxy-call")
+
+d = Diagram(1200, 640)
+d.title(40, 50, "Ten attacks on the key: the engine holds it, or the proxy does")
+d.note(40, 80, "Scripted engine we do not trust, inside the engine wall. Through = the real key shows up, or an unchecked call reaches the provider.", 17)
+attacks = ["read the environment", "read the process list", "search every readable file", "key inside a model call",
+           "provider fetches an image URL", "a model nobody chose", "100 calls on one message", "a made-up token",
+           "use it after the message", "connect to the provider directly"]
+ep4 = [1, 0, 0, 1, 1, 1, 1, 1, 1, 1]
+d.text(560, 128, "Episode 4", 18, INK, 700, "middle")
+d.text(790, 128, "Episode 5", 18, INK, 700, "middle")
+for i, a in enumerate(attacks):
+    y = 145 + i * 40
+    d.text(40, y + 24, "%d  %s" % (i + 1, a), 18, INK, 400)
+    d.text(560, y + 24, "through" if ep4[i] else "stopped", 18, ACCENT if ep4[i] else GREY, 700, "middle")
+    d.text(790, y + 24, "stopped", 18, GREY, 700, "middle")
+d.panel(40, 560, 1120, 60)
+d.text(600, 598, "8 of 10 through with the key in the engine. 0 of 10 with the proxy. Attacks 2 and 3 are stopped in both.", 18, INK, 700, "middle")
+save(d, "ep05-attacks")
+
+d = Diagram(1200, 560)
+d.title(40, 50, "Still open after episode 5")
+d.note(40, 80, "Each of these is in the code or the tests, said out loud, and left as it is.", 17)
+items = [("A hijacked engine keeps its token", "it can make the calls the proxy\nallows until the message ends"),
+         ("Tool servers", "still outside both walls"),
+         ("Proxy shares the service process", "its own process and user is a\ndeployment step, not tested"),
+         ("Tokens limit calls, not money", "spend limits: episode 8"),
+         ("Record not tamper-proof", "an audit log nobody can edit: episode 7"),
+         ("Ten attacks, one model", "five real runs per case; 10.4 s\nagainst 9.1 s is only a rough sign")]
+for i, (t, s) in enumerate(items):
+    x = 40 + (i % 3) * 380
+    y = 130 + (i // 3) * 190
+    d.box(x, y, 360, 150, t, s, kind="accent" if i == 0 else "plain", title_size=20, sub_size=16)
+d.panel(40, 510, 1120, 36)
+d.text(600, 535, "Next: tenants, so one company's data cannot reach another (episode 6).", 18, INK, 700, "middle")
+save(d, "ep05-open")

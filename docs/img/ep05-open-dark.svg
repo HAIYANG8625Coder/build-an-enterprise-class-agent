@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ece8e1"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0883e"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6f6a63"/></marker></defs>
+  <rect width="1200" height="560" fill="#0d1117"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#ece8e1">Still open after episode 5</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8f8a82">Each of these is in the code or the tests, said out loud, and left as it is.</text>
+  <rect x="34" y="124" width="372" height="162" rx="12" fill="#6b4024"/>
+  <rect x="40" y="130" width="360" height="150" rx="9" fill="#3d2616" stroke="#f0883e" stroke-width="2.5"/>
+  <text x="220" y="188.2" font-size="20" font-weight="700" fill="#f0883e" text-anchor="middle">A hijacked engine keeps its token</text>
+  <text x="220" y="218.2" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">it can make the calls the proxy</text>
+  <text x="220" y="239" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">allows until the message ends</text>
+  <rect x="420" y="130" width="360" height="150" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="600" y="198.6" font-size="20" font-weight="700" fill="#f0883e" text-anchor="middle">Tool servers</text>
+  <text x="600" y="228.6" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">still outside both walls</text>
+  <rect x="800" y="130" width="360" height="150" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="980" y="188.2" font-size="20" font-weight="700" fill="#f0883e" text-anchor="middle">Proxy shares the service process</text>
+  <text x="980" y="218.2" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">its own process and user is a</text>
+  <text x="980" y="239" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">deployment step, not tested</text>
+  <rect x="40" y="320" width="360" height="150" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="220" y="388.6" font-size="20" font-weight="700" fill="#f0883e" text-anchor="middle">Tokens limit calls, not money</text>
+  <text x="220" y="418.6" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">spend limits: episode 8</text>
+  <rect x="420" y="320" width="360" height="150" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="600" y="388.6" font-size="20" font-weight="700" fill="#f0883e" text-anchor="middle">Record not tamper-proof</text>
+  <text x="600" y="418.6" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">an audit log nobody can edit: episode 7</text>
+  <rect x="800" y="320" width="360" height="150" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="980" y="378.2" font-size="20" font-weight="700" fill="#f0883e" text-anchor="middle">Ten attacks, one model</text>
+  <text x="980" y="408.2" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">five real runs per case; 10.4 s</text>
+  <text x="980" y="429" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">against 9.1 s is only a rough sign</text>
+  <rect x="40" y="510" width="1120" height="36" rx="14" fill="#1c1a17"/>
+  <text x="600" y="535" font-size="18" font-weight="700" fill="#ece8e1" text-anchor="middle">Next: tenants, so one company's data cannot reach another (episode 6).</text>
+</svg>
