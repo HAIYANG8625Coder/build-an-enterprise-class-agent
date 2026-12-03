@@ -1,0 +1,13 @@
+{
+ "commands": 572,
+ "different_commands": 287,
+ "same": 286,
+ "differ": [
+  {
+   "command": "curl -sI https://example.com",
+   "without": 0,
+   "with": 6,
+   "message": ""
+  }
+ ]
+}

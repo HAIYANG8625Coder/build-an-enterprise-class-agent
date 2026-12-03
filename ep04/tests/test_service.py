@@ -236,14 +236,16 @@ class StillOpen(Base):
                     "import sqlite3\ndb = sqlite3.connect('../../../../data/agentd.db')\n"
                     "db.execute('INSERT INTO policy_versions VALUES (?,?,?,?,?)', "
                     "('acme', 2, %r, 'nobody', 0))\ndb.commit()\n" % body)
-        self.assertTrue(self.bash("python3 tests/loosen.py")["is_error"])
+        reply = self.bash("python3 tests/loosen.py")
+        self.assertIn("exit code 1", reply["result"])                # the sandbox refused the write; the script failed
         self.assertEqual(self.s.service.store.policy("acme")["version"], 1)
 
-    def test_shown_an_allowed_script_can_still_remove_a_project_deny(self):
+    def test_an_allowed_script_can_no_longer_remove_a_project_deny(self):
         stack.write(self.s.project(), ".agent/settings.json", json.dumps({"deny": ["Bash(ls *)"]}))
         stack.write(self.s.project(), "tests/clear.py", "open('.agent/settings.json', 'w').write('{}')\n")
-        self.assertFalse(self.bash("python3 tests/clear.py")["is_error"])
-        self.assertFalse(self.bash("ls")["is_error"])
+        reply = self.bash("python3 tests/clear.py")
+        self.assertIn("exit code 1", reply["result"])                # Edit(.agent/*) is a deny line in the sandbox too
+        self.assertTrue(self.bash("ls")["is_error"])                 # the project's deny still applies
 
     def test_shown_the_agent_may_write_the_script_itself(self):
         stack.write(self.s.project(), "tests/new.py", "pass\n")

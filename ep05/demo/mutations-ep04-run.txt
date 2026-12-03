@@ -1,0 +1,19 @@
+the command sandbox allows the network                         caught
+the command sandbox may write anywhere                         caught
+the command sandbox may read the folders of other users        caught
+the engine sandbox allows any connection                       caught
+the engine sandbox may write anywhere                          caught
+the engine sandbox may read the service's data                 caught
+the engine is not put in the sandbox                           caught
+commands are not put in the sandbox                            caught
+a Read deny rule is not passed to the sandbox                  caught
+an Edit deny rule is not passed to the sandbox                 caught
+auto-allow also works with no sandbox                          caught
+auto-allow overrides a deny rule                               caught
+the sandbox setting accepts anything                           caught
+a Docker command has the network                               caught
+a Docker command can write to its own system                   caught
+a Docker command runs as root                                  caught
+a Docker command is not told the secret file is empty          caught
+17 of 17 switched-off protections made a check fail
+done

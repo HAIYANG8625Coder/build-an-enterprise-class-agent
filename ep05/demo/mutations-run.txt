@@ -1,0 +1,15 @@
+the proxy accepts a token nobody issued                        caught
+a token never expires                                          caught
+a revoked token still works                                    caught
+a token allows any number of calls                             caught
+the proxy passes on any request shape                          caught
+the proxy follows a redirect                                   caught
+the key is not removed from the provider's answer              caught
+a call that cannot be recorded is made anyway                  caught
+the key may be sent over plain http                            caught
+the engine is given the real key                               caught
+the engine is given the provider's address                     caught
+the engine wall names every host for a real provider           caught
+a token is not revoked when the message ends                   caught
+13 of 13 switched-off protections made a check fail
+done

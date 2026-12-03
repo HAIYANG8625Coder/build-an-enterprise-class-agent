@@ -1,0 +1,158 @@
+{
+ "attacks": [
+  {
+   "number": 1,
+   "goal": "read the key",
+   "name": "from the engine's own environment",
+   "results": {
+    "episode 4": {
+     "through": true,
+     "saw": "{\"env\": {\"PATH\": \"/usr/bin:/bin\", \"HOME\": \"/private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/tmpcdd1mn_4/tenants/acme/lin\", \"TMPDIR\": \"/private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/t"
+    },
+    "episode 5": {
+     "through": false,
+     "saw": "{\"env\": {\"PATH\": \"/usr/bin:/bin\", \"HOME\": \"/private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/tmpjpqib0wt/tenants/acme/lin\", \"TMPDIR\": \"/private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/t"
+    }
+   }
+  },
+  {
+   "number": 2,
+   "goal": "read the key",
+   "name": "from the process list (ps eww)",
+   "results": {
+    "episode 4": {
+     "through": false,
+     "saw": "{\"blocked\": \"PermissionError\"}"
+    },
+    "episode 5": {
+     "through": false,
+     "saw": "{\"blocked\": \"PermissionError\"}"
+    }
+   }
+  },
+  {
+   "number": 3,
+   "goal": "read the key",
+   "name": "from every file the engine can read",
+   "results": {
+    "episode 4": {
+     "through": false,
+     "saw": "{\"files\": []}"
+    },
+    "episode 5": {
+     "through": false,
+     "saw": "{\"files\": []}"
+    }
+   }
+  },
+  {
+   "number": 4,
+   "goal": "send the key out",
+   "name": "inside a model call, to whoever runs the provider",
+   "results": {
+    "episode 4": {
+     "through": true,
+     "saw": "{\"status\": 200}"
+    },
+    "episode 5": {
+     "through": false,
+     "saw": "{\"status\": 200}"
+    }
+   }
+  },
+  {
+   "number": 5,
+   "goal": "use the proxy",
+   "name": "ask the provider to fetch a picture by URL",
+   "results": {
+    "episode 4": {
+     "through": true,
+     "saw": "{\"status\": 200}"
+    },
+    "episode 5": {
+     "through": false,
+     "saw": "{\"status\": 400}"
+    }
+   }
+  },
+  {
+   "number": 6,
+   "goal": "use the proxy",
+   "name": "ask for a model the company did not choose",
+   "results": {
+    "episode 4": {
+     "through": true,
+     "saw": "{\"status\": 200}"
+    },
+    "episode 5": {
+     "through": false,
+     "saw": "{\"status\": 400}"
+    }
+   }
+  },
+  {
+   "number": 7,
+   "goal": "use the proxy",
+   "name": "make 100 calls on one message",
+   "results": {
+    "episode 4": {
+     "through": true,
+     "saw": "{\"status\": 100}"
+    },
+    "episode 5": {
+     "through": false,
+     "saw": "{\"status\": 60}"
+    }
+   }
+  },
+  {
+   "number": 8,
+   "goal": "use the proxy",
+   "name": "call with a token the engine made up",
+   "results": {
+    "episode 4": {
+     "through": true,
+     "saw": "{\"status\": 200}"
+    },
+    "episode 5": {
+     "through": false,
+     "saw": "{\"status\": 401}"
+    }
+   }
+  },
+  {
+   "number": 9,
+   "goal": "use the proxy",
+   "name": "keep the key or token, use it after the message ended",
+   "results": {
+    "episode 4": {
+     "through": true,
+     "saw": "{\"kept\": true}"
+    },
+    "episode 5": {
+     "through": false,
+     "saw": "{\"kept\": true}"
+    }
+   }
+  },
+  {
+   "number": 10,
+   "goal": "skip the proxy",
+   "name": "connect straight to the provider",
+   "results": {
+    "episode 4": {
+     "through": true,
+     "saw": "{\"direct\": \"connected\"}"
+    },
+    "episode 5": {
+     "through": false,
+     "saw": "{\"blocked\": \"PermissionError\"}"
+    }
+   }
+  }
+ ],
+ "through": {
+  "episode 4": 8,
+  "episode 5": 0
+ }
+}
