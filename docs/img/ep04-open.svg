@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1f1f"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4600b"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a49c"/></marker></defs>
+  <rect width="1200" height="560" fill="#ffffff"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#1f1f1f">Still open after episode 4</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8a8a8a">Each of these is in the code, tested or measured, and left as it is.</text>
+  <rect x="40" y="130" width="360" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="220" y="188.8" font-size="22" font-weight="700" fill="#d4600b" text-anchor="middle">Tool servers</text>
+  <text x="220" y="221.4" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">started by the service,</text>
+  <text x="220" y="242.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">outside both walls</text>
+  <rect x="420" y="130" width="360" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="600" y="188.8" font-size="22" font-weight="700" fill="#d4600b" text-anchor="middle">Files in your own folder</text>
+  <text x="600" y="221.4" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">a wall does not stop a program</text>
+  <text x="600" y="242.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">reading what has no deny rule</text>
+  <rect x="794" y="124" width="372" height="162" rx="12" fill="#e9c9ae"/>
+  <rect x="800" y="130" width="360" height="150" rx="9" fill="#fcefe5" stroke="#d4600b" stroke-width="2.5"/>
+  <text x="980" y="188.8" font-size="22" font-weight="700" fill="#d4600b" text-anchor="middle">Docker, capital letters</text>
+  <text x="980" y="221.4" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">CONFIG/SECRETS.ENV reads the</text>
+  <text x="980" y="242.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">password file; not fixed</text>
+  <rect x="40" y="320" width="360" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="220" y="378.8" font-size="22" font-weight="700" fill="#d4600b" text-anchor="middle">Engine reaches any host</text>
+  <text x="220" y="411.4" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">real model: port 443 anywhere,</text>
+  <text x="220" y="432.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">while it holds the model key</text>
+  <rect x="420" y="320" width="360" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="600" y="378.8" font-size="22" font-weight="700" fill="#d4600b" text-anchor="middle">Mac profile has no limits</text>
+  <text x="600" y="411.4" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">no process or memory cap</text>
+  <text x="600" y="432.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">(Docker has 128 and 256 MB)</text>
+  <rect x="800" y="320" width="360" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="980" y="378.8" font-size="22" font-weight="700" fill="#d4600b" text-anchor="middle">Tested on one Mac</text>
+  <text x="980" y="411.4" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">Docker only through Colima;</text>
+  <text x="980" y="432.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">sandbox-exec is marked deprecated</text>
+  <rect x="40" y="510" width="1120" height="36" rx="14" fill="#f0ede6"/>
+  <text x="600" y="535" font-size="18" font-weight="700" fill="#1f1f1f" text-anchor="middle">Next: a key the engine never sees (episode 5).</text>
+</svg>

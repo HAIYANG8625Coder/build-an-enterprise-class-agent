@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ece8e1"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0883e"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6f6a63"/></marker></defs>
+  <rect width="1200" height="620" fill="#0d1117"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#ece8e1">Two walls: one around the engine, one around every command</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8f8a82">macOS refuses a sandbox inside a sandbox, so the service, which is outside both, starts the commands.</text>
+  <rect x="40" y="110" width="1120" height="130" rx="14" fill="#1c1a17"/>
+  <text x="600" y="148" font-size="17" font-weight="700" fill="#ece8e1" text-anchor="middle">Service (outside both walls)</text>
+  <rect x="64" y="154" width="252" height="76" rx="12" fill="#6b4024"/>
+  <rect x="70" y="160" width="240" height="64" rx="9" fill="#3d2616" stroke="#f0883e" stroke-width="2.5"/>
+  <text x="190" y="186.25" font-size="20" font-weight="700" fill="#f0883e" text-anchor="middle">Rules</text>
+  <text x="190" y="216.25" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">may it start?</text>
+  <rect x="700" y="160" width="300" height="64" rx="10" fill="#2a2723" stroke="#ece8e1" stroke-width="2.5"/>
+  <text x="850" y="186.25" font-size="20" font-weight="700" fill="#ece8e1" text-anchor="middle">Runner</text>
+  <text x="850" y="216.25" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">starts each approved command</text>
+  <path d="M316,192 L694,192" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <rect x="40" y="270" width="520" height="270" rx="14" fill="#1c1a17"/>
+  <text x="300" y="308" font-size="17" font-weight="700" fill="#ece8e1" text-anchor="middle">Wall 2: engine.sb</text>
+  <rect x="70" y="320" width="220" height="90" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="180" y="349.5" font-size="20" font-weight="700" fill="#f0883e" text-anchor="middle">Engine process</text>
+  <text x="180" y="379.5" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">reads and writes the</text>
+  <text x="180" y="399" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">user's folder only</text>
+  <rect x="320" y="320" width="210" height="90" rx="9" fill="#2a2723" stroke="#6f6a63" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="425" y="350.8" font-size="20" font-weight="700" fill="#aca69d" text-anchor="middle">Model</text>
+  <text x="425" y="380.8" font-size="14" font-weight="400" fill="#aca69d" text-anchor="middle">one address</text>
+  <text x="425" y="399" font-size="14" font-weight="400" fill="#aca69d" text-anchor="middle">(real model: any host, :443)</text>
+  <path d="M296,365 L314,365" fill="none" stroke="#6f6a63" stroke-width="2" stroke-dasharray="10 7" marker-end="url(#agrey)"/>
+  <text x="70" y="450" font-size="16" font-weight="400" fill="#aca69d">Asks the service for a tool call.</text>
+  <text x="70" y="475" font-size="16" font-weight="400" fill="#aca69d">Cannot start a command itself.</text>
+  <rect x="640" y="270" width="520" height="270" rx="14" fill="#1c1a17"/>
+  <text x="900" y="308" font-size="17" font-weight="700" fill="#ece8e1" text-anchor="middle">Wall 1: command.sb (or a Docker container)</text>
+  <rect x="670" y="320" width="460" height="90" rx="10" fill="#2a2723" stroke="#ece8e1" stroke-width="2.5"/>
+  <text x="900" y="349.5" font-size="20" font-weight="700" fill="#ece8e1" text-anchor="middle">One shell command</text>
+  <text x="900" y="379.5" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">no network card, writes only in the user's folder,</text>
+  <text x="900" y="399" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">denied files refused by the system</text>
+  <text x="670" y="450" font-size="16" font-weight="400" fill="#aca69d">Starts fresh for every command and ends with it.</text>
+  <text x="670" y="475" font-size="16" font-weight="400" fill="#aca69d">No escape parameter exists to ask for less.</text>
+  <path d="M850,230 L850,264" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <rect x="40" y="560" width="1120" height="44" rx="14" fill="#1c1a17"/>
+  <text x="600" y="590" font-size="17" font-weight="700" fill="#ece8e1" text-anchor="middle">Tool servers are started by the service too, and run outside both walls (see the end).</text>
+</svg>

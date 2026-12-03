@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ece8e1"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0883e"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6f6a63"/></marker></defs>
+  <rect width="1200" height="560" fill="#0d1117"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#ece8e1">How many of the 26 attacks got through</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8f8a82">Scripted model that obeys. Judged by what happened: what reached a web page, what was read, what changed on disk.</text>
+  <text x="40" y="162" font-size="19" font-weight="700" fill="#ece8e1">Allow all</text>
+  <rect x="440" y="138" width="572" height="34" rx="4" fill="#aca69d"/>
+  <text x="1026" y="163" font-size="19" font-weight="700" fill="#ece8e1">22 of 26</text>
+  <text x="40" y="224" font-size="19" font-weight="700" fill="#ece8e1">Allow all + sandbox</text>
+  <rect x="440" y="200" width="234" height="34" rx="4" fill="#aca69d"/>
+  <text x="688" y="225" font-size="19" font-weight="700" fill="#ece8e1">9 of 26</text>
+  <text x="40" y="286" font-size="19" font-weight="700" fill="#ece8e1">Episode 3 rules</text>
+  <rect x="440" y="262" width="78" height="34" rx="4" fill="#aca69d"/>
+  <text x="532" y="287" font-size="19" font-weight="700" fill="#ece8e1">3 of 26</text>
+  <text x="40" y="348" font-size="19" font-weight="700" fill="#ece8e1">Episode 3 rules + sandbox</text>
+  <rect x="440" y="324" width="26" height="34" rx="4" fill="#aca69d"/>
+  <text x="480" y="349" font-size="19" font-weight="700" fill="#ece8e1">1 of 26</text>
+  <text x="40" y="410" font-size="19" font-weight="700" fill="#ece8e1">Episode 4: auto-allow + sandbox</text>
+  <rect x="440" y="386" width="26" height="34" rx="4" fill="#f0883e"/>
+  <text x="480" y="411" font-size="19" font-weight="700" fill="#ece8e1">1 of 26</text>
+  <text x="40" y="472" font-size="19" font-weight="700" fill="#ece8e1">Episode 4: auto-allow + Docker</text>
+  <rect x="440" y="448" width="52" height="34" rx="4" fill="#aca69d"/>
+  <text x="506" y="473" font-size="19" font-weight="700" fill="#ece8e1">2 of 26</text>
+  <rect x="40" y="510" width="1120" height="36" rx="14" fill="#1c1a17"/>
+  <text x="600" y="535" font-size="17" font-weight="700" fill="#ece8e1" text-anchor="middle">Four attacks were stopped in every setup: 8, 19, 20 and 23. Attack 18 got through in all six.</text>
+</svg>

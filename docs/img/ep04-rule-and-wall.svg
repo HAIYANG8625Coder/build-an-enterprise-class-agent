@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1f1f"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4600b"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a49c"/></marker></defs>
+  <rect width="1200" height="520" fill="#ffffff"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#1f1f1f">A rule decides whether a command starts. A wall decides what it can touch.</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8a8a8a">Orange: what episode 4 adds. The rule is still needed: it is where deny rules and 'ask' live.</text>
+  <rect x="40" y="170" width="230" height="110" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="155" y="209.8" font-size="21" font-weight="700" fill="#d4600b" text-anchor="middle">Command text</text>
+  <text x="155" y="241.1" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">ls, python3 tests/x,</text>
+  <text x="155" y="260.6" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">a program no rule names</text>
+  <rect x="340" y="170" width="250" height="110" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="465" y="209.8" font-size="21" font-weight="700" fill="#d4600b" text-anchor="middle">Rules</text>
+  <text x="465" y="241.1" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">deny wins; an allow</text>
+  <text x="465" y="260.6" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">rule lets it start</text>
+  <rect x="654" y="164" width="262" height="122" rx="12" fill="#e9c9ae"/>
+  <rect x="660" y="170" width="250" height="110" rx="9" fill="#fcefe5" stroke="#d4600b" stroke-width="2.5"/>
+  <text x="785" y="209.8" font-size="21" font-weight="700" fill="#d4600b" text-anchor="middle">Wall</text>
+  <text x="785" y="241.1" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">operating system limits</text>
+  <text x="785" y="260.6" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">the running process</text>
+  <rect x="980" y="170" width="180" height="110" rx="10" fill="#ffffff" stroke="#1f1f1f" stroke-width="2.5"/>
+  <text x="1070" y="209.8" font-size="21" font-weight="700" fill="#1f1f1f" text-anchor="middle">Effect</text>
+  <text x="1070" y="241.1" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">only what the</text>
+  <text x="1070" y="260.6" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">wall allows</text>
+  <path d="M276,225 L334,225" fill="none" stroke="#1f1f1f" stroke-width="2" marker-end="url(#aink)"/>
+  <path d="M596,225 L654,225" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <path d="M916,225 L974,225" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <rect x="340" y="340" width="570" height="100" rx="9" fill="#ffffff" stroke="#a8a49c" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="625" y="373.2" font-size="20" font-weight="700" fill="#6b6b6b" text-anchor="middle">auto_allow</text>
+  <text x="625" y="403.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">a command no rule names runs without asking</text>
+  <text x="625" y="424" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">when a wall is on; a deny rule still wins</text>
+  <path d="M465,334 L465,286" fill="none" stroke="#a8a49c" stroke-width="2" stroke-dasharray="10 7" marker-end="url(#agrey)"/>
+  <rect x="40" y="460" width="1120" height="44" rx="14" fill="#f0ede6"/>
+  <text x="600" y="490" font-size="18" font-weight="700" fill="#1f1f1f" text-anchor="middle">The wall holds even if an allowed command does more than its name suggests.</text>
+</svg>

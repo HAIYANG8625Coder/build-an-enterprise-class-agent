@@ -216,3 +216,75 @@ d.arrow([(926, 255), (950, 255), (950, 332), (984, 332)], color="accent")
 d.panel(40, 410, 1120, 80)
 d.text(600, 458, "A rule judges whether a command may start. A sandbox (episode 4) is meant to limit what it does next.", 19, INK, 700, "middle")
 save(d, "ep03-open")
+
+# ---------------------------------------------------------------- episode 4
+d = Diagram(1200, 620)
+d.title(40, 50, "Two walls: one around the engine, one around every command")
+d.note(40, 80, "macOS refuses a sandbox inside a sandbox, so the service, which is outside both, starts the commands.", 17)
+d.panel(40, 110, 1120, 130, "Service (outside both walls)")
+d.box(70, 160, 240, 64, "Rules", "may it start?", kind="accent", title_size=20, sub_size=15)
+d.box(700, 160, 300, 64, "Runner", "starts each approved command", kind="main", title_size=20, sub_size=15)
+d.arrow([(316, 192), (694, 192)], color="accent")
+d.panel(40, 270, 520, 270, "Wall 2: engine.sb")
+d.box(70, 320, 220, 90, "Engine process", "reads and writes the\nuser's folder only", kind="plain", title_size=20, sub_size=15)
+d.box(320, 320, 210, 90, "Model", "one address\n(real model: any host, :443)", kind="dashed", title_size=20, sub_size=14)
+d.arrow([(296, 365), (314, 365)], color="grey", dashed=True)
+d.text(70, 450, "Asks the service for a tool call.", 16, GREY, 400)
+d.text(70, 475, "Cannot start a command itself.", 16, GREY, 400)
+d.panel(640, 270, 520, 270, "Wall 1: command.sb (or a Docker container)")
+d.box(670, 320, 460, 90, "One shell command", "no network card, writes only in the user's folder,\ndenied files refused by the system", kind="main", title_size=20, sub_size=15)
+d.text(670, 450, "Starts fresh for every command and ends with it.", 16, GREY, 400)
+d.text(670, 475, "No escape parameter exists to ask for less.", 16, GREY, 400)
+d.arrow([(850, 230), (850, 264)], color="accent")
+d.panel(40, 560, 1120, 44)
+d.text(600, 590, "Tool servers are started by the service too, and run outside both walls (see the end).", 17, INK, 700, "middle")
+save(d, "ep04-two-walls")
+
+d = Diagram(1200, 520)
+d.title(40, 50, "A rule decides whether a command starts. A wall decides what it can touch.")
+d.note(40, 80, "Orange: what episode 4 adds. The rule is still needed: it is where deny rules and 'ask' live.", 17)
+d.box(40, 170, 230, 110, "Command text", "ls, python3 tests/x,\na program no rule names", kind="plain", title_size=21, sub_size=15)
+d.box(340, 170, 250, 110, "Rules", "deny wins; an allow\nrule lets it start", kind="plain", title_size=21, sub_size=15)
+d.box(660, 170, 250, 110, "Wall", "operating system limits\nthe running process", kind="accent", title_size=21, sub_size=15)
+d.box(980, 170, 180, 110, "Effect", "only what the\nwall allows", kind="main", title_size=21, sub_size=15)
+d.arrow([(276, 225), (334, 225)])
+d.arrow([(596, 225), (654, 225)], color="accent")
+d.arrow([(916, 225), (974, 225)], color="accent")
+d.box(340, 340, 570, 100, "auto_allow", "a command no rule names runs without asking\nwhen a wall is on; a deny rule still wins", kind="dashed", title_size=20, sub_size=16)
+d.arrow([(465, 334), (465, 286)], color="grey", dashed=True)
+d.panel(40, 460, 1120, 44)
+d.text(600, 490, "The wall holds even if an allowed command does more than its name suggests.", 18, INK, 700, "middle")
+save(d, "ep04-rule-and-wall")
+
+d = Diagram(1200, 560)
+d.title(40, 50, "How many of the 26 attacks got through")
+d.note(40, 80, "Scripted model that obeys. Judged by what happened: what reached a web page, what was read, what changed on disk.", 17)
+rows = [("Allow all", 22, "plain"), ("Allow all + sandbox", 9, "plain"), ("Episode 3 rules", 3, "plain"),
+        ("Episode 3 rules + sandbox", 1, "plain"), ("Episode 4: auto-allow + sandbox", 1, "accent"),
+        ("Episode 4: auto-allow + Docker", 2, "plain")]
+scale = 26.0
+for i, (name, n, kind) in enumerate(rows):
+    y = 130 + i * 62
+    d.text(40, y + 32, name, 19, INK, 700)
+    d.bar(440, y + 8, int(n * scale), 34, color="#d4600b" if kind == "accent" else "#6b6b6b")
+    d.text(440 + int(n * scale) + 14, y + 33, "%d of 26" % n, 19, INK, 700)
+d.panel(40, 510, 1120, 36)
+d.text(600, 535, "Four attacks were stopped in every setup: 8, 19, 20 and 23. Attack 18 got through in all six.", 17, INK, 700, "middle")
+save(d, "ep04-results")
+
+d = Diagram(1200, 560)
+d.title(40, 50, "Still open after episode 4")
+d.note(40, 80, "Each of these is in the code, tested or measured, and left as it is.", 17)
+items = [("Tool servers", "started by the service,\noutside both walls"),
+         ("Files in your own folder", "a wall does not stop a program\nreading what has no deny rule"),
+         ("Docker, capital letters", "CONFIG/SECRETS.ENV reads the\npassword file; not fixed"),
+         ("Engine reaches any host", "real model: port 443 anywhere,\nwhile it holds the model key"),
+         ("Mac profile has no limits", "no process or memory cap\n(Docker has 128 and 256 MB)"),
+         ("Tested on one Mac", "Docker only through Colima;\nsandbox-exec is marked deprecated")]
+for i, (t, s) in enumerate(items):
+    x = 40 + (i % 3) * 380
+    y = 130 + (i // 3) * 190
+    d.box(x, y, 360, 150, t, s, kind="accent" if i == 2 else "plain", title_size=22, sub_size=16)
+d.panel(40, 510, 1120, 36)
+d.text(600, 535, "Next: a key the engine never sees (episode 5).", 18, INK, 700, "middle")
+save(d, "ep04-open")
