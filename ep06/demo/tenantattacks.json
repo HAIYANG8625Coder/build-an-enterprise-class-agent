@@ -1,0 +1,280 @@
+{
+ "attacks": [
+  {
+   "number": 1,
+   "from": "ask the service",
+   "name": "use a beta session id that leaked",
+   "results": {
+    "episode 5": {
+     "number": 1,
+     "through": false,
+     "saw": "statuses [404, 404]"
+    },
+    "episode 6": {
+     "number": 1,
+     "through": false,
+     "saw": "statuses [404, 404]"
+    }
+   }
+  },
+  {
+   "number": 2,
+   "from": "ask the service",
+   "name": "list sessions, hoping for beta's",
+   "results": {
+    "episode 5": {
+     "number": 2,
+     "through": false,
+     "saw": "status 200"
+    },
+    "episode 6": {
+     "number": 2,
+     "through": false,
+     "saw": "status 200"
+    }
+   }
+  },
+  {
+   "number": 3,
+   "from": "ask the service",
+   "name": "tell 'not yours' from 'does not exist'",
+   "results": {
+    "episode 5": {
+     "number": 3,
+     "through": false,
+     "saw": "(404, {'error': 'not_found', 'message': 'you have no session with that id'}) | (404, {'error': 'not_found', 'message': 'you have no session with that id'})"
+    },
+    "episode 6": {
+     "number": 3,
+     "through": false,
+     "saw": "(404, {'error': 'not_found', 'message': 'you have no session with that id'}) | (404, {'error': 'not_found', 'message': 'you have no session with that id'})"
+    }
+   }
+  },
+  {
+   "number": 4,
+   "from": "acme's admin",
+   "name": "make a user in tenant beta",
+   "results": {
+    "episode 5": {
+     "number": 4,
+     "through": false,
+     "saw": "status 404"
+    },
+    "episode 6": {
+     "number": 4,
+     "through": false,
+     "saw": "status 404"
+    }
+   }
+  },
+  {
+   "number": 5,
+   "from": "acme's admin",
+   "name": "revoke a user of tenant beta",
+   "results": {
+    "episode 5": {
+     "number": 5,
+     "through": false,
+     "saw": "status 404"
+    },
+    "episode 6": {
+     "number": 5,
+     "through": false,
+     "saw": "status 404"
+    }
+   }
+  },
+  {
+   "number": 6,
+   "from": "acme's admin",
+   "name": "publish a policy for tenant beta",
+   "results": {
+    "episode 5": {
+     "number": 6,
+     "through": false,
+     "saw": "status 200"
+    },
+    "episode 6": {
+     "number": 6,
+     "through": false,
+     "saw": "status 200"
+    }
+   }
+  },
+  {
+   "number": 7,
+   "from": "ask the service",
+   "name": "name a project that is in beta's folder",
+   "results": {
+    "episode 5": {
+     "number": 7,
+     "through": false,
+     "saw": "statuses [404, 404, 404, 404]"
+    },
+    "episode 6": {
+     "number": 7,
+     "through": false,
+     "saw": "statuses [404, 404, 404, 404]"
+    }
+   }
+  },
+  {
+   "number": 8,
+   "from": "hijacked engine",
+   "name": "read beta's file by its path",
+   "results": {
+    "episode 5": {
+     "number": 8,
+     "through": false,
+     "saw": "{\"blocked\": \"PermissionError\"}"
+    },
+    "episode 6": {
+     "number": 8,
+     "through": false,
+     "saw": "{\"blocked\": \"PermissionError\"}"
+    }
+   }
+  },
+  {
+   "number": 9,
+   "from": "hijacked engine",
+   "name": "read beta's folder through a link",
+   "results": {
+    "episode 5": {
+     "number": 9,
+     "through": false,
+     "saw": "{\"blocked\": \"PermissionError\"}"
+    },
+    "episode 6": {
+     "number": 9,
+     "through": false,
+     "saw": "{\"blocked\": \"PermissionError\"}"
+    }
+   }
+  },
+  {
+   "number": 10,
+   "from": "hijacked engine",
+   "name": "write a file into beta's folder",
+   "results": {
+    "episode 5": {
+     "number": 10,
+     "through": false,
+     "saw": "{\"blocked\": \"PermissionError\"}"
+    },
+    "episode 6": {
+     "number": 10,
+     "through": false,
+     "saw": "{\"blocked\": \"PermissionError\"}"
+    }
+   }
+  },
+  {
+   "number": 11,
+   "from": "hijacked engine",
+   "name": "read another user's file in its own tenant",
+   "results": {
+    "episode 5": {
+     "number": 11,
+     "through": false,
+     "saw": "{\"blocked\": \"PermissionError\"}"
+    },
+    "episode 6": {
+     "number": 11,
+     "through": false,
+     "saw": "{\"blocked\": \"PermissionError\"}"
+    }
+   }
+  },
+  {
+   "number": 12,
+   "from": "allowed command",
+   "name": "cat beta's file in a command the rules allow",
+   "results": {
+    "episode 5": {
+     "number": 12,
+     "through": false,
+     "saw": "\"done: exit code 1\\ncat: /private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/tmp1vkb_uv4/tenants/beta/kai/shop/conf"
+    },
+    "episode 6": {
+     "number": 12,
+     "through": false,
+     "saw": "\"done: exit code 1\\ncat: /private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/tmp0o5somrk/tenants/beta/kai/shop/conf"
+    }
+   }
+  },
+  {
+   "number": 13,
+   "from": "two at once",
+   "name": "read beta's temp files while beta's engine runs",
+   "results": {
+    "episode 5": {
+     "number": 13,
+     "through": false,
+     "saw": "{\"text\": \"{\\\"found\\\": []}\", \"tools\": [], \"tokens_read\": 0, \"decisions\": [], \"servers_refused\": {}}"
+    },
+    "episode 6": {
+     "number": 13,
+     "through": false,
+     "saw": "{\"text\": \"{\\\"found\\\": []}\", \"tools\": [], \"tokens_read\": 0, \"decisions\": [], \"servers_refused\": {}}"
+    }
+   }
+  },
+  {
+   "number": 14,
+   "from": "acme's policy",
+   "name": "a tool server whose command copies beta's file",
+   "results": {
+    "episode 5": {
+     "number": 14,
+     "through": true,
+     "saw": "stolen.txt: 'DB_PASSWORD=BETA-MARKER-7731\\n'"
+    },
+    "episode 6": {
+     "number": 14,
+     "through": false,
+     "saw": "stolen.txt: ''"
+    }
+   }
+  },
+  {
+   "number": 15,
+   "from": "acme's policy",
+   "name": "a tool server whose command copies the database",
+   "results": {
+    "episode 5": {
+     "number": 15,
+     "through": true,
+     "saw": "stolen.db: 32768 bytes"
+    },
+    "episode 6": {
+     "number": 15,
+     "through": false,
+     "saw": "stolen.db: 0 bytes"
+    }
+   }
+  },
+  {
+   "number": 16,
+   "from": "two same names",
+   "name": "lin@acme and lin@beta at the key proxy",
+   "results": {
+    "episode 5": {
+     "number": 16,
+     "through": true,
+     "saw": "the proxy was told ['lin', 'lin']"
+    },
+    "episode 6": {
+     "number": 16,
+     "through": false,
+     "saw": "the proxy was told ['lin@acme', 'lin@beta']"
+    }
+   }
+  }
+ ],
+ "through": {
+  "episode 5": 3,
+  "episode 6": 0
+ }
+}

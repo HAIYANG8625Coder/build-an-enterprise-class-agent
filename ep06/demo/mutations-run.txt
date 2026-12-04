@@ -1,0 +1,43 @@
+the command sandbox allows the network                         caught
+the command sandbox may write anywhere                         caught
+the command sandbox may read the folders of other users        caught
+the engine sandbox allows any connection                       caught
+the engine sandbox may write anywhere                          caught
+the engine sandbox may read the service's data                 caught
+the engine is not put in the sandbox                           caught
+commands are not put in the sandbox                            caught
+a Read deny rule is not passed to the sandbox                  caught
+an Edit deny rule is not passed to the sandbox                 caught
+auto-allow also works with no sandbox                          caught
+auto-allow overrides a deny rule                               caught
+the sandbox setting accepts anything                           caught
+a Docker command has the network                               caught
+a Docker command can write to its own system                   caught
+a Docker command runs as root                                  caught
+a Docker command is not told the secret file is empty          caught
+the proxy accepts a token nobody issued                        caught
+a token never expires                                          caught
+a revoked token still works                                    caught
+a token allows any number of calls                             caught
+the proxy passes on any request shape                          caught
+the proxy follows a redirect                                   caught
+the key is not removed from the provider's answer              caught
+a call that cannot be recorded is made anyway                  caught
+the key may be sent over plain http                            caught
+the engine is given the real key                               caught
+the engine is given the provider's address                     caught
+the engine wall names every host for a real provider           caught
+a token is not revoked when the message ends                   caught
+tool servers are started without their wall                    caught
+the tool server sandbox may read everything                    caught
+the tool server sandbox may write anywhere                     caught
+the tool server sandbox allows the network                     NOT CAUGHT (first run: the test started Python in a folder the wall hides, so it never tried the network; fixed with python -I and a control, then caught)
+docker mode starts a tool server with no wall                  caught
+the proxy is told a bare name, not name@tenant                 caught
+a token does not say which tenant it is for                    caught
+every tenant is served with the same key                       caught
+a tenant with no key is not refused                            caught
+a tenant or user name is not checked before it becomes a path  caught
+a session of another user can be used                          caught
+an admin can manage users of another tenant                    caught
+42 of 42 after the fix (41 of 42 on the first run)
