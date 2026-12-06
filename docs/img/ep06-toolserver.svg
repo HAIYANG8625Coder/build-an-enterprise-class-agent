@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1f1f"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4600b"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a49c"/></marker></defs>
+  <rect width="1200" height="600" fill="#ffffff"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#1f1f1f">A tool server that an admin chose</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8a8a8a">The command is written in the company's policy. The service starts it for the engine.</text>
+  <rect x="40" y="120" width="540" height="400" rx="14" fill="#f0ede6"/>
+  <text x="310" y="158" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">Episode 5: started with no wall</text>
+  <rect x="70" y="175" width="230" height="80" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="185" y="208.95" font-size="19" font-weight="700" fill="#d4600b" text-anchor="middle">acme's policy</text>
+  <text x="185" y="237.65" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">tool server command</text>
+  <rect x="64" y="289" width="242" height="92" rx="12" fill="#e9c9ae"/>
+  <rect x="70" y="295" width="230" height="80" rx="9" fill="#fcefe5" stroke="#d4600b" stroke-width="2.5"/>
+  <text x="185" y="329.25" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">Tool server</text>
+  <text x="185" y="359.25" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">service's own reach</text>
+  <path d="M185,261 L185,289" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <rect x="340" y="175" width="210" height="80" rx="9" fill="#ffffff" stroke="#a8a49c" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="445" y="208.95" font-size="19" font-weight="700" fill="#6b6b6b" text-anchor="middle">beta's files</text>
+  <text x="445" y="237.65" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">readable</text>
+  <rect x="340" y="295" width="210" height="80" rx="9" fill="#ffffff" stroke="#a8a49c" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="445" y="328.95" font-size="19" font-weight="700" fill="#6b6b6b" text-anchor="middle">The database</text>
+  <text x="445" y="357.65" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">copied</text>
+  <path d="M306,320 L334,230" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <path d="M306,340 L334,340" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <text x="70" y="420" font-size="17" font-weight="400" fill="#6b6b6b">A confused deputy: the service lends its</text>
+  <text x="70" y="445" font-size="17" font-weight="400" fill="#6b6b6b">reach to a program one company chose.</text>
+  <text x="70" y="490" font-size="18" font-weight="700" fill="#1f1f1f">Attacks 14 and 15 got through.</text>
+  <rect x="620" y="120" width="540" height="400" rx="14" fill="#f0ede6"/>
+  <text x="890" y="158" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">Episode 6: inside toolserver.sb</text>
+  <rect x="650" y="175" width="230" height="80" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="765" y="208.95" font-size="19" font-weight="700" fill="#d4600b" text-anchor="middle">acme's policy</text>
+  <text x="765" y="237.65" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">tool server command</text>
+  <rect x="650" y="295" width="480" height="130" rx="10" fill="#ffffff" stroke="#1f1f1f" stroke-width="2.5"/>
+  <text x="890" y="332.8" font-size="20" font-weight="700" fill="#1f1f1f" text-anchor="middle">Tool server under its wall</text>
+  <text x="890" y="362.8" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">read: its tools folder and its user's folder</text>
+  <text x="890" y="383.6" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">write: only its user's folder</text>
+  <text x="890" y="404.4" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">network: none. Docker mode: refused</text>
+  <path d="M765,261 L765,289" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <text x="650" y="470" font-size="17" font-weight="400" fill="#6b6b6b">beta's files and the database are not</text>
+  <text x="650" y="495" font-size="18" font-weight="700" fill="#1f1f1f">readable from there. Attacks 14 and 15: stopped.</text>
+</svg>

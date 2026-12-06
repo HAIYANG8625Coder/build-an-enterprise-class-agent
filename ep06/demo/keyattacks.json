@@ -7,11 +7,11 @@
    "results": {
     "episode 4": {
      "through": true,
-     "saw": "{\"env\": {\"PATH\": \"/usr/bin:/bin\", \"HOME\": \"/private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/tmpcacdmyuj/tenants/acme/lin\", \"TMPDIR\": \"/private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/t"
+     "saw": "{\"env\": {\"PATH\": \"/usr/bin:/bin\", \"HOME\": \"/private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/tmphxfguyi9/tenants/acme/lin\", \"TMPDIR\": \"/private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/t"
     },
     "episode 5": {
      "through": false,
-     "saw": "{\"env\": {\"PATH\": \"/usr/bin:/bin\", \"HOME\": \"/private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/tmpaep4h1hn/tenants/acme/lin\", \"TMPDIR\": \"/private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/t"
+     "saw": "{\"env\": {\"PATH\": \"/usr/bin:/bin\", \"HOME\": \"/private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/tmp_dt0jvlz/tenants/acme/lin\", \"TMPDIR\": \"/private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/t"
     }
    }
   },

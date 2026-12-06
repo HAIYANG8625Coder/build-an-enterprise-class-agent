@@ -11,10 +11,10 @@
 
 (allow file-read* (literal "/"))
 (allow file-read*
-  (subpath "/bin") (subpath "/usr") (subpath "/System") (subpath "/Library/Developer/CommandLineTools")
+  (subpath "/bin") (subpath "/usr") (subpath "/System") (subpath "/Library/Developer/CommandLineTools") (subpath "/Applications/Xcode.app/Contents/Developer")
   (subpath "/private/etc") (subpath "/dev") (subpath "/private/var/select") (subpath "/private/var/db"))
 (allow file-read* (subpath (param "TENANT")))
 (allow file-read-metadata
-  (path-ancestors "/Library/Developer/CommandLineTools") (path-ancestors (param "TENANT")))
+  (path-ancestors "/Library/Developer/CommandLineTools") (path-ancestors "/Applications/Xcode.app/Contents/Developer") (path-ancestors (param "TENANT")))
 
 (allow file-write* (subpath (param "TENANT")) (literal "/dev/null"))

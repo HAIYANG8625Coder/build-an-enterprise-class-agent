@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1f1f"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4600b"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a49c"/></marker></defs>
+  <rect width="1200" height="640" fill="#ffffff"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#1f1f1f">What two companies still share</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8a8a8a">Orange: the shared part that was open in episode 5 and has its own wall in episode 6.</text>
+  <rect x="40" y="120" width="540" height="190" rx="14" fill="#f0ede6"/>
+  <text x="310" y="158" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">Tenant acme</text>
+  <rect x="70" y="175" width="230" height="100" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="185" y="219.25" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">Engine</text>
+  <text x="185" y="249.25" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">scripted, not trusted</text>
+  <rect x="320" y="175" width="230" height="100" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="435" y="218.95" font-size="19" font-weight="700" fill="#d4600b" text-anchor="middle">tenants/acme/lin/</text>
+  <text x="435" y="247.65" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">its only folder</text>
+  <rect x="620" y="120" width="540" height="190" rx="14" fill="#f0ede6"/>
+  <text x="890" y="158" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">Tenant beta</text>
+  <rect x="650" y="175" width="230" height="100" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="765" y="219.25" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">Engine</text>
+  <text x="765" y="249.25" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">scripted, not trusted</text>
+  <rect x="900" y="175" width="230" height="100" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="1015" y="218.95" font-size="19" font-weight="700" fill="#d4600b" text-anchor="middle">tenants/beta/kai/</text>
+  <text x="1015" y="247.65" font-size="15" font-weight="400" fill="#6b6b6b" text-anchor="middle">its only folder</text>
+  <text x="300" y="340" font-size="17" font-weight="400" fill="#6b6b6b" text-anchor="middle">Walls of episodes 4 and 5: the folder and the key</text>
+  <text x="900" y="340" font-size="17" font-weight="400" fill="#6b6b6b" text-anchor="middle">are already separate for each user.</text>
+  <rect x="40" y="370" width="1120" height="250" rx="14" fill="#f0ede6"/>
+  <text x="600" y="408" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">Shared by both tenants</text>
+  <rect x="70" y="430" width="195" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="167.5" y="490.5" font-size="19" font-weight="700" fill="#d4600b" text-anchor="middle">Service process</text>
+  <text x="167.5" y="519.2" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">same routes,</text>
+  <text x="167.5" y="537.4" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">same memory</text>
+  <rect x="285" y="430" width="195" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="382.5" y="490.5" font-size="19" font-weight="700" fill="#d4600b" text-anchor="middle">Database</text>
+  <text x="382.5" y="519.2" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">users, sessions,</text>
+  <text x="382.5" y="537.4" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">policies</text>
+  <rect x="500" y="430" width="195" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="597.5" y="490.5" font-size="19" font-weight="700" fill="#d4600b" text-anchor="middle">Key proxy</text>
+  <text x="597.5" y="519.2" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">now told name@tenant,</text>
+  <text x="597.5" y="537.4" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">one key per tenant</text>
+  <rect x="709" y="424" width="207" height="162" rx="12" fill="#e9c9ae"/>
+  <rect x="715" y="430" width="195" height="150" rx="9" fill="#fcefe5" stroke="#d4600b" stroke-width="2.5"/>
+  <text x="812.5" y="490.5" font-size="19" font-weight="700" fill="#d4600b" text-anchor="middle">Tool server list</text>
+  <text x="812.5" y="519.2" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">named by each admin;</text>
+  <text x="812.5" y="537.4" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">now in its own sandbox</text>
+  <rect x="930" y="430" width="195" height="150" rx="9" fill="#ffffff" stroke="#a8a49c" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="1027.5" y="490.5" font-size="19" font-weight="700" fill="#6b6b6b" text-anchor="middle">Kernel</text>
+  <text x="1027.5" y="519.2" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">one host, one OS user:</text>
+  <text x="1027.5" y="537.4" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">not separated</text>
+</svg>

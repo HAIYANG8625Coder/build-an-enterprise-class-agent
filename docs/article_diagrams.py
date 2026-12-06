@@ -373,3 +373,84 @@ for i, (t, s) in enumerate(items):
 d.panel(40, 510, 1120, 36)
 d.text(600, 535, "Next: tenants, so one company's data cannot reach another (episode 6).", 18, INK, 700, "middle")
 save(d, "ep05-open")
+
+# ---------------------------------------------------------------- episode 6
+d = Diagram(1200, 640)
+d.title(40, 50, "What two companies still share")
+d.note(40, 80, "Orange: the shared part that was open in episode 5 and has its own wall in episode 6.", 17)
+d.panel(40, 120, 540, 190, "Tenant acme")
+d.box(70, 175, 230, 100, "Engine", "scripted, not trusted", kind="plain", title_size=20, sub_size=15)
+d.box(320, 175, 230, 100, "tenants/acme/lin/", "its only folder", kind="plain", title_size=19, sub_size=15)
+d.panel(620, 120, 540, 190, "Tenant beta")
+d.box(650, 175, 230, 100, "Engine", "scripted, not trusted", kind="plain", title_size=20, sub_size=15)
+d.box(900, 175, 230, 100, "tenants/beta/kai/", "its only folder", kind="plain", title_size=19, sub_size=15)
+d.text(300, 340, "Walls of episodes 4 and 5: the folder and the key", 17, GREY, 400, "middle")
+d.text(900, 340, "are already separate for each user.", 17, GREY, 400, "middle")
+d.panel(40, 370, 1120, 250, "Shared by both tenants")
+items = [("Service process", "same routes,\nsame memory", "plain"),
+         ("Database", "users, sessions,\npolicies", "plain"),
+         ("Key proxy", "now told name@tenant,\none key per tenant", "plain"),
+         ("Tool server list", "named by each admin;\nnow in its own sandbox", "accent"),
+         ("Kernel", "one host, one OS user:\nnot separated", "dashed")]
+for i, (t, s, k) in enumerate(items):
+    d.box(70 + i * 215, 430, 195, 150, t, s, kind=k, title_size=19, sub_size=14)
+save(d, "ep06-shared")
+
+d = Diagram(1200, 600)
+d.title(40, 50, "A tool server that an admin chose")
+d.note(40, 80, "The command is written in the company's policy. The service starts it for the engine.", 17)
+d.panel(40, 120, 540, 400, "Episode 5: started with no wall")
+d.box(70, 175, 230, 80, "acme's policy", "tool server command", kind="plain", title_size=19, sub_size=15)
+d.box(70, 295, 230, 80, "Tool server", "service's own reach", kind="accent", title_size=20, sub_size=15)
+d.arrow([(185, 261), (185, 289)], color="accent")
+d.box(340, 175, 210, 80, "beta's files", "readable", kind="dashed", title_size=19, sub_size=15)
+d.box(340, 295, 210, 80, "The database", "copied", kind="dashed", title_size=19, sub_size=15)
+d.arrow([(306, 320), (334, 230)], color="accent")
+d.arrow([(306, 340), (334, 340)], color="accent")
+d.text(70, 420, "A confused deputy: the service lends its", 17, GREY, 400)
+d.text(70, 445, "reach to a program one company chose.", 17, GREY, 400)
+d.text(70, 490, "Attacks 14 and 15 got through.", 18, INK, 700)
+d.panel(620, 120, 540, 400, "Episode 6: inside toolserver.sb")
+d.box(650, 175, 230, 80, "acme's policy", "tool server command", kind="plain", title_size=19, sub_size=15)
+d.box(650, 295, 480, 130, "Tool server under its wall", "read: its tools folder and its user's folder\nwrite: only its user's folder\nnetwork: none. Docker mode: refused", kind="main", title_size=20, sub_size=16)
+d.arrow([(765, 261), (765, 289)], color="accent")
+d.text(650, 470, "beta's files and the database are not", 17, GREY, 400)
+d.text(650, 495, "readable from there. Attacks 14 and 15: stopped.", 18, INK, 700)
+save(d, "ep06-toolserver")
+
+d = Diagram(1200, 800)
+d.title(40, 50, "Sixteen attacks from one company on another")
+d.note(40, 80, "Two tenants on one service. Through = beta's marker or the database reached acme, or acme changed something of beta's.", 17)
+names = ["leaked beta session id", "list sessions", "'not yours' vs 'does not exist'", "make a user in beta",
+         "revoke a user of beta", "publish a policy for beta", "a project in beta's folder", "read beta's file by path",
+         "beta's folder through a link", "write into beta's folder", "another user in its own tenant",
+         "cat beta's file in an allowed command", "beta's temp files, both engines running",
+         "tool server copies beta's file", "tool server copies the database", "lin@acme and lin@beta at the proxy"]
+e5 = [0] * 13 + [1, 1, 1]
+d.text(800, 128, "Episode 5", 18, INK, 700, "middle")
+d.text(1000, 128, "Episode 6", 18, INK, 700, "middle")
+for i, a in enumerate(names):
+    y = 140 + i * 35
+    d.text(40, y + 22, "%d  %s" % (i + 1, a), 17, INK, 400)
+    d.text(800, y + 22, "through" if e5[i] else "stopped", 17, ACCENT if e5[i] else GREY, 700, "middle")
+    d.text(1000, y + 22, "stopped", 17, GREY, 700, "middle")
+d.panel(40, 715, 1120, 60)
+d.text(600, 752, "3 of 16 through on episode 5's code. 0 of 16 on this episode's. The 13 folder attacks held in both.", 18, INK, 700, "middle")
+save(d, "ep06-attacks")
+
+d = Diagram(1200, 560)
+d.title(40, 50, "Still open after episode 6")
+d.note(40, 80, "Each of these is in the code or the tests, said out loud, and left as it is.", 17)
+items = [("One host, one kernel, one user", "the walls are sandboxes, not\nseparate machines or users"),
+         ("Tool servers have no network", "one that needs it is not covered;\nno per-tenant egress lists"),
+         ("No shared folder in a tenant", "users of one tenant are apart by\nfolder; a team folder is not built"),
+         ("Money per tenant", "spend limits: episode 8"),
+         ("Who reads whose audit trail", "an audit log nobody can edit: episode 7"),
+         ("Sixteen attacks, one model", "scripted engine; five real runs\nper case; one Mac and one kernel")]
+for i, (t, s) in enumerate(items):
+    x = 40 + (i % 3) * 380
+    y = 130 + (i // 3) * 190
+    d.box(x, y, 360, 150, t, s, kind="accent" if i == 0 else "plain", title_size=20, sub_size=16)
+d.panel(40, 510, 1120, 36)
+d.text(600, 535, "Next: an audit log nobody can edit, and who may read whose (episode 7).", 18, INK, 700, "middle")
+save(d, "ep06-open")

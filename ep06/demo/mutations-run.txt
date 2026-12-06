@@ -31,7 +31,7 @@ a token is not revoked when the message ends                   caught
 tool servers are started without their wall                    caught
 the tool server sandbox may read everything                    caught
 the tool server sandbox may write anywhere                     caught
-the tool server sandbox allows the network                     NOT CAUGHT (first run: the test started Python in a folder the wall hides, so it never tried the network; fixed with python -I and a control, then caught)
+the tool server sandbox allows the network                     caught
 docker mode starts a tool server with no wall                  caught
 the proxy is told a bare name, not name@tenant                 caught
 a token does not say which tenant it is for                    caught
@@ -40,4 +40,4 @@ a tenant with no key is not refused                            caught
 a tenant or user name is not checked before it becomes a path  caught
 a session of another user can be used                          caught
 an admin can manage users of another tenant                    caught
-42 of 42 after the fix (41 of 42 on the first run)
+42 of 42 switched-off protections made a check fail

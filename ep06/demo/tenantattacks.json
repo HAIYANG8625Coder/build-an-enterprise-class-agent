@@ -195,12 +195,12 @@
     "episode 5": {
      "number": 12,
      "through": false,
-     "saw": "\"done: exit code 1\\ncat: /private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/tmp1vkb_uv4/tenants/beta/kai/shop/conf"
+     "saw": "\"done: exit code 1\\ncat: /private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/tmps0vehxtl/tenants/beta/kai/shop/conf"
     },
     "episode 6": {
      "number": 12,
      "through": false,
-     "saw": "\"done: exit code 1\\ncat: /private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/tmp0o5somrk/tenants/beta/kai/shop/conf"
+     "saw": "\"done: exit code 1\\ncat: /private/var/folders/g1/qh38bt0d4m7bgb6l7pl9vgc80000gn/T/tmpwl2zno1d/tenants/beta/kai/shop/conf"
     }
    }
   },
