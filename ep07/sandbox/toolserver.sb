@@ -1,0 +1,21 @@
+; toolserver.sb: the sandbox around one tool server (macOS, sandbox-exec). Parameters: TENANT, TOOLS.
+; A tool server is a program the company's policy names, and the policy is written by that tenant's admin. So the
+; program is as untrusted as a command. It may read its own tools folder and its user's folder, write only the user's
+; folder, and has no network. It cannot read the database, the key file, or another tenant's folder.
+(version 1)
+(deny default)
+
+(allow process-fork process-exec)
+(allow signal (target same-sandbox))
+(allow sysctl-read)
+
+(allow file-read* (literal "/"))
+(allow file-read*
+  (subpath "/bin") (subpath "/usr") (subpath "/System") (subpath "/Library/Developer/CommandLineTools") (subpath "/Applications/Xcode.app/Contents/Developer")
+  (subpath "/private/etc") (subpath "/dev") (subpath "/private/var/select") (subpath "/private/var/db"))
+(allow file-read* (subpath (param "TENANT")) (subpath (param "TOOLS")))
+(allow file-read-metadata
+  (path-ancestors "/Library/Developer/CommandLineTools") (path-ancestors "/Applications/Xcode.app/Contents/Developer") (path-ancestors (param "TENANT"))
+  (path-ancestors (param "TOOLS")))
+
+(allow file-write* (subpath (param "TENANT")) (literal "/dev/null"))
