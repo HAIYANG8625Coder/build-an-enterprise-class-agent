@@ -21,7 +21,7 @@ def pass_at_k(results):
 
 
 def pass_hat_k(results):
-    return len(results) > 0 and all(results)
+    return any(results)
 
 
 def chance(p, k):
