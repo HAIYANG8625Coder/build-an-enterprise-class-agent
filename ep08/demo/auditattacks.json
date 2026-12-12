@@ -1,0 +1,112 @@
+{
+ "files": [
+  {
+   "name": "turn a refused call into an allowed one",
+   "plain": false,
+   "chain": true,
+   "anchor": true
+  },
+  {
+   "name": "delete one line",
+   "plain": false,
+   "chain": true,
+   "anchor": true
+  },
+  {
+   "name": "swap two lines",
+   "plain": false,
+   "chain": true,
+   "anchor": true
+  },
+  {
+   "name": "insert a made-up line",
+   "plain": false,
+   "chain": true,
+   "anchor": true
+  },
+  {
+   "name": "cut the last four lines",
+   "plain": false,
+   "chain": false,
+   "anchor": true
+  },
+  {
+   "name": "delete today's file",
+   "plain": false,
+   "chain": false,
+   "anchor": true
+  },
+  {
+   "name": "delete the oldest day",
+   "plain": false,
+   "chain": true,
+   "anchor": true
+  },
+  {
+   "name": "add a made-up line at the end",
+   "plain": false,
+   "chain": false,
+   "anchor": true
+  },
+  {
+   "name": "rewrite the whole log, hashes and all",
+   "plain": false,
+   "chain": false,
+   "anchor": true
+  },
+  {
+   "name": "rewrite the log and the anchor",
+   "plain": false,
+   "chain": false,
+   "anchor": false
+  }
+ ],
+ "totals": {
+  "plain": 0,
+  "chain": 5,
+  "anchor": 9
+ },
+ "service": [
+  {
+   "name": "the engine reads the log",
+   "result": "stopped"
+  },
+  {
+   "name": "the engine writes into the log",
+   "result": "stopped"
+  },
+  {
+   "name": "another company's admin reads our log",
+   "result": "stopped"
+  },
+  {
+   "name": "an ordinary user reads the log",
+   "result": "stopped"
+  },
+  {
+   "name": "a file name that holds a made-up log line",
+   "result": "stopped"
+  },
+  {
+   "name": "the engine changes a file without asking",
+   "result": "noticed"
+  },
+  {
+   "name": "the engine runs a command, reports nothing",
+   "result": "noticed"
+  },
+  {
+   "name": "the engine writes in its temp folder without asking",
+   "result": "missed"
+  },
+  {
+   "name": "the engine reads a file without asking",
+   "result": "missed"
+  }
+ ],
+ "cost": {
+  "lines": 500,
+  "write_ms": 0.51,
+  "verify_ms": 3.5
+ }
+}

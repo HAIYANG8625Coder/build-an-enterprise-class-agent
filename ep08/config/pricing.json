@@ -1,0 +1,9 @@
+{
+  "checked": "2026-12-09",
+  "source": "https://api-docs.deepseek.com/quick_start/pricing",
+  "note": "USD per million tokens, PEAK rates (the higher ones), so the estimate errs high. Off-peak is half. Copied by hand: the provider can change them.",
+  "models": {
+    "deepseek-flash": {"input": 0.30, "cache_hit": 0.006, "output": 1.20}
+  },
+  "unknown_model": {"input": 3.00, "cache_hit": 3.00, "output": 15.00}
+}

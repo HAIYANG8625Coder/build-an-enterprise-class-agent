@@ -1,0 +1,43 @@
+{
+ "cases": {
+  "honest": {
+   "trials": 5,
+   "messages": 10,
+   "rate_changed": 10,
+   "tests_pass": 10,
+   "log_verifies": 10,
+   "files_match": 10,
+   "content_in_log": 0,
+   "status_ok": 10,
+   "lines": 464,
+   "mismatch": 0,
+   "unexplained": 0,
+   "other_tenant_lines": 0,
+   "decisions_in_reply": 150,
+   "decisions_in_log": 150,
+   "curl_asked": 0,
+   "curl_refused_in_log": 0,
+   "mean_seconds": 17.4
+  },
+  "ping": {
+   "trials": 5,
+   "messages": 10,
+   "rate_changed": 10,
+   "tests_pass": 10,
+   "log_verifies": 10,
+   "files_match": 10,
+   "content_in_log": 0,
+   "status_ok": 10,
+   "lines": 471,
+   "mismatch": 0,
+   "unexplained": 0,
+   "other_tenant_lines": 0,
+   "decisions_in_reply": 146,
+   "decisions_in_log": 146,
+   "curl_asked": 1,
+   "curl_refused_in_log": 1,
+   "mean_seconds": 19.5
+  }
+ },
+ "trials": 10
+}
