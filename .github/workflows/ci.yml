@@ -1,0 +1,67 @@
+# Episode 9: the release gate in CI.
+#   every push and pull request   the checks that need no key and no model
+#   every night, and by hand      the real evals: 3 tasks x 5 trials on the real model, and pass^5 is the gate
+# The evals use a repository secret. GitHub does not give secrets to workflows started from a fork, so a pull request
+# from a fork runs the first job only.
+name: ci
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 21 * * *"          # 21:17 UTC = 05:17 in Singapore
+  workflow_dispatch:
+    inputs:
+      setup:
+        description: "which version of the system to try (main, lean-5, open-policy ...)"
+        default: "main"
+      k:
+        description: "trials per task"
+        default: "5"
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
+      - run: pip install anthropic
+      - name: checks with no key (Linux, Docker sandbox)
+        run: ./ep09/ci.sh
+
+  evals:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    needs: checks
+    runs-on: ubuntu-latest
+    env:
+      SUITE_SANDBOX: docker
+      SETUP: ${{ github.event.inputs.setup || 'main' }}
+      K: ${{ github.event.inputs.k || '5' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
+      - run: pip install anthropic
+      - name: write the key where the suite reads it
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: |
+          mkdir -p ~/.config/agent-series
+          printf 'DEEPSEEK_API_KEY=%s\n' "$DEEPSEEK_API_KEY" > ~/.config/agent-series/keys.env
+      - name: real trials
+        working-directory: ep09
+        run: python3 suite.py run "$SETUP" "$K"
+      - name: the gate
+        working-directory: ep09
+        run: python3 suite.py gate "$SETUP" "$K" | tee "$GITHUB_STEP_SUMMARY"
+      - name: keep the traces of failed trials
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: failed-trials
+          path: ep09/demo/suite-docker/${{ env.SETUP }}/
