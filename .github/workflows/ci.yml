@@ -23,7 +23,7 @@ permissions:
 
 jobs:
   checks:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04     # not ubuntu-latest: on 2026-12-12 that was Ubuntu 26.04, which has no Python 3.9 build
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,7 +36,7 @@ jobs:
   evals:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     needs: checks
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04     # not ubuntu-latest: on 2026-12-12 that was Ubuntu 26.04, which has no Python 3.9 build
     env:
       SUITE_SANDBOX: docker
       SETUP: ${{ github.event.inputs.setup || 'main' }}
