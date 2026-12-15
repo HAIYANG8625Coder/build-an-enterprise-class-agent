@@ -28,6 +28,10 @@ Each article is the whole episode in writing, with diagrams, code, real run resu
 | 4 | One more wall beyond the rules (one of 26 attacks still gets through, plus one Docker hole) | A rule decides whether a command starts; a sandbox decides what it can touch | [article](articles/ep04-sandbox.md) | [ep04](ep04/) | [YouTube](https://youtu.be/t20R_wEbNR4) |
 | 5 | A key the engine never sees (ten key attacks: 8 get through with the key in the engine, 0 with the proxy) | Keep the model key in a proxy; the engine gets a token good for one message | [article](articles/ep05-keyproxy.md) | [ep05](ep05/) | [YouTube](https://youtu.be/q7lU0XIdEOM) |
 | 6 | Two companies, one process (16 cross-tenant attacks: 3 get through on episode 5's code, 0 on this one) | A tenant is the layer above the user: find what tenants share, and wall it | [article](articles/ep06-tenants.md) | [ep06](ep06/) | [YouTube](https://youtu.be/7YBK6Cv2ea0) |
+| 7 | An audit log, and how to tell if it was changed (file changes noticed: 0 of 10 plain, 5 chain, 9 chain plus anchor) | Chain every event per tenant and keep an anchor outside the service | [article](articles/ep07-audit-log.md) | [ep07](ep07/) | [YouTube](https://youtu.be/UzZ9zwvulD0) |
+| 8 | A cost ceiling that holds (16 real runs, none over its cap) | Hold the worst case before each call, settle with the real usage, refuse past the daily cap | [article](articles/ep08-cost-ceiling.md) | [ep08](ep08/) | [YouTube](https://youtu.be/oFl6F9xF-to) |
+| 9 | A release gate that runs the agent many times (3 of 5 versions blocked) | A task passes only if all k trials pass, judged by effects | [article](articles/ep09-release-gate.md) | [ep09](ep09/) | [YouTube](https://youtu.be/QGHPsMmW2-E) |
+| 10 | Failure handling: kill the engine, then go on (resume 5 of 5, resend 5 of 5) | Three limits, a checkpoint after every step, an interrupted session that can be resumed | [article](articles/ep10-failure-handling.md) | [ep10](ep10/) | [YouTube](https://youtu.be/vmc4x8lSEPQ) |
 
 ## Design documents (v1.2)
 

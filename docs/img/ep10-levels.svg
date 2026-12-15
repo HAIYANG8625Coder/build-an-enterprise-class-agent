@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1f1f"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4600b"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a49c"/></marker></defs>
+  <rect width="1200" height="600" fill="#ffffff"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#1f1f1f">Three sizes of failure, three limits</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8a8a8a">Orange: what the engine does by itself. Grey: what the service keeps in its database, out of the engine's reach.</text>
+  <rect x="34" y="124" width="352" height="202" rx="12" fill="#e9c9ae"/>
+  <rect x="40" y="130" width="340" height="190" rx="9" fill="#fcefe5" stroke="#d4600b" stroke-width="2.5"/>
+  <text x="210" y="198.4" font-size="22" font-weight="700" fill="#d4600b" text-anchor="middle">One model call</text>
+  <text x="210" y="231" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">engine waits 90 s, proxy 60 s</text>
+  <text x="210" y="251.8" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">up to 3 retries, back-off</text>
+  <text x="210" y="272.6" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">0.5 s doubling, at most 8 s</text>
+  <rect x="430" y="130" width="340" height="190" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="600" y="198.4" font-size="22" font-weight="700" fill="#d4600b" text-anchor="middle">One message (a turn)</text>
+  <text x="600" y="231" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">600 s, then the engine is killed</text>
+  <text x="600" y="251.8" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">the user is told how long it ran</text>
+  <text x="600" y="272.6" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">and how to go on</text>
+  <rect x="820" y="130" width="340" height="190" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="990" y="208.8" font-size="22" font-weight="700" fill="#d4600b" text-anchor="middle">One session</text>
+  <text x="990" y="241.4" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">idle for 24 hours: closed</text>
+  <text x="990" y="262.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">HTTP 410, written in the audit log</text>
+  <rect x="40" y="360" width="1120" height="210" rx="14" fill="#f0ede6"/>
+  <text x="600" y="400" font-size="18" font-weight="700" fill="#1f1f1f" text-anchor="middle">After every finished step the engine saves the conversation (write a temporary file, then rename).</text>
+  <text x="600" y="436" font-size="17" font-weight="400" fill="#6b6b6b" text-anchor="middle">A turn that ends without finishing leaves the session 'interrupted'. So does a service restart</text>
+  <text x="600" y="466" font-size="17" font-weight="400" fill="#6b6b6b" text-anchor="middle">that finds a turn 'running'. POST /sessions/ID/resume then runs a turn that says: the last step</text>
+  <text x="600" y="496" font-size="17" font-weight="400" fill="#6b6b6b" text-anchor="middle">may or may not have happened, look at the project first, then finish the task.</text>
+</svg>

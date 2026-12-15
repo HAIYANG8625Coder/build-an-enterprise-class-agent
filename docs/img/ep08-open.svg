@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1f1f"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4600b"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a49c"/></marker></defs>
+  <rect width="1200" height="560" fill="#ffffff"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#1f1f1f">Still open after episode 8</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8a8a8a">Each of these is in the code or the tests, said out loud, and left as it is.</text>
+  <rect x="34" y="124" width="372" height="162" rx="12" fill="#e9c9ae"/>
+  <rect x="40" y="130" width="360" height="150" rx="9" fill="#fcefe5" stroke="#d4600b" stroke-width="2.5"/>
+  <text x="220" y="188.2" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">Input estimate too low</text>
+  <text x="220" y="218.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">one call can cross the cap, at most one;</text>
+  <text x="220" y="239" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">made in a test, not seen in real runs</text>
+  <rect x="420" y="130" width="360" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="600" y="188.2" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">A day is a UTC day</text>
+  <text x="600" y="218.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">not the company's time zone; no monthly,</text>
+  <text x="600" y="239" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">per-session or per-company cap</text>
+  <rect x="800" y="130" width="360" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="980" y="188.2" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">An estimate, not the invoice</text>
+  <text x="980" y="218.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">hand-copied prices with a date; the</text>
+  <text x="980" y="239" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">provider's bill is the truth</text>
+  <rect x="40" y="320" width="360" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="220" y="378.2" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">Only model calls</text>
+  <text x="220" y="408.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">a command that runs for hours costs</text>
+  <text x="220" y="429" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">machine money we do not see</text>
+  <rect x="420" y="320" width="360" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="600" y="378.2" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">One database</text>
+  <text x="600" y="408.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">a few hundred users at once need a</text>
+  <text x="600" y="429" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">bigger one than this</text>
+  <rect x="800" y="320" width="360" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="980" y="378.2" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">One model, small runs</text>
+  <text x="980" y="408.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">three to five runs per case;</text>
+  <text x="980" y="429" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">stopped is not a guarantee</text>
+  <rect x="40" y="510" width="1120" height="36" rx="14" fill="#f0ede6"/>
+  <text x="600" y="535" font-size="18" font-weight="700" fill="#1f1f1f" text-anchor="middle">Next: a release gate that stops a change that makes the agent worse (episode 9).</text>
+</svg>

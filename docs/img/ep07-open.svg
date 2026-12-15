@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1f1f"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4600b"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a49c"/></marker></defs>
+  <rect width="1200" height="560" fill="#ffffff"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#1f1f1f">Still open after episode 7</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8a8a8a">Each of these is in the code or the tests, said out loud, and left as it is.</text>
+  <rect x="34" y="124" width="372" height="162" rx="12" fill="#e9c9ae"/>
+  <rect x="40" y="130" width="360" height="150" rx="9" fill="#fcefe5" stroke="#d4600b" stroke-width="2.5"/>
+  <text x="220" y="188.2" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">Same host, same owner</text>
+  <text x="220" y="218.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">whoever can write the log and the</text>
+  <text x="220" y="239" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">anchor can rewrite history; ship it elsewhere</text>
+  <rect x="420" y="130" width="360" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="600" y="198.6" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">No signature</text>
+  <text x="600" y="228.6" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">the hash is not signed with a key</text>
+  <rect x="800" y="130" width="360" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="980" y="198.6" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">A crash between line and anchor</text>
+  <text x="980" y="228.6" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">the log looks broken until a person looks</text>
+  <rect x="40" y="320" width="360" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="220" y="388.6" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">No retention or rotation</text>
+  <text x="220" y="418.6" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">deleting old days breaks verification</text>
+  <rect x="420" y="320" width="360" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="600" y="388.6" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">Two sessions of one user</text>
+  <text x="600" y="418.6" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">a file change can be put on the wrong one</text>
+  <rect x="800" y="320" width="360" height="150" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="980" y="378.2" font-size="20" font-weight="700" fill="#d4600b" text-anchor="middle">Self-reported engine events</text>
+  <text x="980" y="408.2" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">checked only against what the service</text>
+  <text x="980" y="429" font-size="16" font-weight="400" fill="#6b6b6b" text-anchor="middle">or proxy also saw</text>
+  <rect x="40" y="510" width="1120" height="36" rx="14" fill="#f0ede6"/>
+  <text x="600" y="535" font-size="18" font-weight="700" fill="#1f1f1f" text-anchor="middle">Next: a cost ceiling per user per day (episode 8).</text>
+</svg>

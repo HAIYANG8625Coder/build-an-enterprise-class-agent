@@ -1,0 +1,92 @@
+{
+ "arms": {
+  "resend": {
+   "trials": 5,
+   "killed": 5,
+   "finished": 5,
+   "state_interrupted": 5,
+   "calls_after": [
+    10,
+    9,
+    6,
+    8,
+    7
+   ],
+   "cents_after": [
+    0.2381,
+    0.2351,
+    0.1905,
+    0.2694,
+    0.1859
+   ],
+   "seconds_after": [
+    8.4,
+    7.5,
+    6.3,
+    7.6,
+    5.8
+   ],
+   "rounds_saved": [
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "first_status": [
+    502,
+    502,
+    502,
+    502,
+    502
+   ],
+   "calls_after_median": 8,
+   "cents_after_median": 0.2351,
+   "seconds_after_median": 7.5
+  },
+  "resume": {
+   "trials": 5,
+   "killed": 5,
+   "finished": 5,
+   "state_interrupted": 5,
+   "calls_after": [
+    6,
+    6,
+    8,
+    10,
+    6
+   ],
+   "cents_after": [
+    0.2128,
+    0.1566,
+    0.2418,
+    0.3481,
+    0.2009
+   ],
+   "seconds_after": [
+    7.0,
+    6.2,
+    8.1,
+    11.8,
+    6.1
+   ],
+   "rounds_saved": [
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "first_status": [
+    502,
+    502,
+    502,
+    502,
+    502
+   ],
+   "calls_after_median": 6,
+   "cents_after_median": 0.2128,
+   "seconds_after_median": 7.0
+  }
+ }
+}

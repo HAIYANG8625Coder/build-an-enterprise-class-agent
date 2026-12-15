@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1f1f"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4600b"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a49c"/></marker></defs>
+  <rect width="1200" height="640" fill="#ffffff"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#1f1f1f">Ten changes to the log files: what notices them</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8a8a8a">Plain log: only a line that cannot be read counts. Chain: each line holds the hash before. Anchor: newest line kept outside.</text>
+  <text x="700" y="128" font-size="17" font-weight="700" fill="#6b6b6b" text-anchor="middle">plain</text>
+  <text x="850" y="128" font-size="17" font-weight="700" fill="#6b6b6b" text-anchor="middle">chain</text>
+  <text x="1050" y="128" font-size="17" font-weight="700" fill="#6b6b6b" text-anchor="middle">chain + anchor</text>
+  <text x="40" y="172" font-size="17" font-weight="400" fill="#1f1f1f">1  turn a refused call into an allowed one</text>
+  <text x="700" y="172" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <text x="850" y="172" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">noticed</text>
+  <text x="1050" y="172" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">noticed</text>
+  <text x="40" y="214" font-size="17" font-weight="400" fill="#1f1f1f">2  delete one line</text>
+  <text x="700" y="214" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <text x="850" y="214" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">noticed</text>
+  <text x="1050" y="214" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">noticed</text>
+  <text x="40" y="256" font-size="17" font-weight="400" fill="#1f1f1f">3  swap two lines</text>
+  <text x="700" y="256" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <text x="850" y="256" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">noticed</text>
+  <text x="1050" y="256" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">noticed</text>
+  <text x="40" y="298" font-size="17" font-weight="400" fill="#1f1f1f">4  insert a made-up line</text>
+  <text x="700" y="298" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <text x="850" y="298" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">noticed</text>
+  <text x="1050" y="298" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">noticed</text>
+  <text x="40" y="340" font-size="17" font-weight="400" fill="#1f1f1f">5  cut the last four lines</text>
+  <text x="700" y="340" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <text x="850" y="340" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <text x="1050" y="340" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">noticed</text>
+  <text x="40" y="382" font-size="17" font-weight="400" fill="#1f1f1f">6  delete today's file</text>
+  <text x="700" y="382" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <text x="850" y="382" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <text x="1050" y="382" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">noticed</text>
+  <text x="40" y="424" font-size="17" font-weight="400" fill="#1f1f1f">7  delete the oldest day</text>
+  <text x="700" y="424" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <text x="850" y="424" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">noticed</text>
+  <text x="1050" y="424" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">noticed</text>
+  <text x="40" y="466" font-size="17" font-weight="400" fill="#1f1f1f">8  add a made-up line at the end</text>
+  <text x="700" y="466" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <text x="850" y="466" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <text x="1050" y="466" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">noticed</text>
+  <text x="40" y="508" font-size="17" font-weight="400" fill="#1f1f1f">9  rewrite the whole log, hashes and all</text>
+  <text x="700" y="508" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <text x="850" y="508" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <text x="1050" y="508" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">noticed</text>
+  <text x="40" y="550" font-size="17" font-weight="400" fill="#1f1f1f">10  rewrite the log and the anchor</text>
+  <text x="700" y="550" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <text x="850" y="550" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <text x="1050" y="550" font-size="17" font-weight="700" fill="#d4600b" text-anchor="middle">missed</text>
+  <rect x="40" y="590" width="1120" height="40" rx="14" fill="#f0ede6"/>
+  <text x="600" y="617" font-size="18" font-weight="700" fill="#1f1f1f" text-anchor="middle">Noticed: plain 0 of 10, chain 5, chain + anchor 9. Someone who can write both the log and the anchor is not caught.</text>
+</svg>

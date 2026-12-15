@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ece8e1"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0883e"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6f6a63"/></marker></defs>
+  <rect width="1200" height="600" fill="#0d1117"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#ece8e1">One trial or ten: what the gate sees in lean-5</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8f8a82">lean-5 is a change that caps the engine at 5 model calls per message. Task fix-tax, 10 real trials: 9 passed, 1 failed.</text>
+  <text x="40" y="135" font-size="17" font-weight="700" fill="#aca69d">trial</text>
+  <rect x="124" y="104" width="70" height="58" rx="12" fill="#6b4024"/>
+  <rect x="130" y="110" width="58" height="46" rx="9" fill="#3d2616" stroke="#f0883e" stroke-width="2.5"/>
+  <text x="159" y="139.6" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">F</text>
+  <rect x="200" y="110" width="58" height="46" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="229" y="139.6" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">P</text>
+  <rect x="270" y="110" width="58" height="46" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="299" y="139.6" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">P</text>
+  <rect x="340" y="110" width="58" height="46" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="369" y="139.6" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">P</text>
+  <rect x="410" y="110" width="58" height="46" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="439" y="139.6" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">P</text>
+  <rect x="480" y="110" width="58" height="46" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="509" y="139.6" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">P</text>
+  <rect x="550" y="110" width="58" height="46" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="579" y="139.6" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">P</text>
+  <rect x="620" y="110" width="58" height="46" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="649" y="139.6" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">P</text>
+  <rect x="690" y="110" width="58" height="46" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="719" y="139.6" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">P</text>
+  <rect x="760" y="110" width="58" height="46" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="789" y="139.6" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">P</text>
+  <rect x="40" y="200" width="540" height="180" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="310" y="272.5" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">A gate that runs 1 trial</text>
+  <text x="310" y="305.1" font-size="17" font-weight="400" fill="#aca69d" text-anchor="middle">passes this change about 9 times in 10</text>
+  <text x="310" y="327.2" font-size="17" font-weight="400" fill="#aca69d" text-anchor="middle">(chance one trial passes: 0.9)</text>
+  <rect x="614" y="194" width="552" height="192" rx="12" fill="#6b4024"/>
+  <rect x="620" y="200" width="540" height="180" rx="9" fill="#3d2616" stroke="#f0883e" stroke-width="2.5"/>
+  <text x="890" y="272.5" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">A gate that needs all 10 (pass^10)</text>
+  <text x="890" y="305.1" font-size="17" font-weight="400" fill="#aca69d" text-anchor="middle">passes it about 35 times in 100</text>
+  <text x="890" y="327.2" font-size="17" font-weight="400" fill="#aca69d" text-anchor="middle">(0.9 to the power 10 = 0.349)</text>
+  <rect x="40" y="420" width="1120" height="150" rx="14" fill="#1c1a17"/>
+  <text x="600" y="460" font-size="19" font-weight="700" fill="#ece8e1" text-anchor="middle">Same chance per trial, different gate. pass^5 would be 0.59.</text>
+  <text x="600" y="496" font-size="17" font-weight="400" fill="#aca69d" text-anchor="middle">In the real batch the one failure came on the first trial, so the gate blocked lean-5.</text>
+  <text x="600" y="530" font-size="17" font-weight="400" fill="#aca69d" text-anchor="middle">A gate that only needs one success (pass@k) would have let it through.</text>
+</svg>

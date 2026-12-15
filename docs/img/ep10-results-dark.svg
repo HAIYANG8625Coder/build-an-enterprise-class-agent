@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ece8e1"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0883e"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6f6a63"/></marker></defs>
+  <rect width="1200" height="560" fill="#0d1117"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#ece8e1">Killed after three saved steps: resume or send again</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8f8a82">DeepSeek flash, the tax-rate task, 5 trials each. The engine is killed from outside with SIGKILL.</text>
+  <text x="60" y="125" font-size="17" font-weight="700" fill="#aca69d"></text>
+  <text x="330" y="125" font-size="17" font-weight="700" fill="#aca69d">finished</text>
+  <text x="520" y="125" font-size="17" font-weight="700" fill="#aca69d">calls after the kill</text>
+  <text x="800" y="125" font-size="17" font-weight="700" fill="#aca69d">cents after the kill</text>
+  <text x="1040" y="125" font-size="17" font-weight="700" fill="#aca69d">seconds</text>
+  <rect x="40" y="150" width="1120" height="84" rx="14" fill="#1c1a17"/>
+  <text x="60" y="202" font-size="19" font-weight="700" fill="#f0883e">resume</text>
+  <text x="330" y="202" font-size="18" font-weight="400" fill="#ece8e1">5 of 5</text>
+  <text x="520" y="202" font-size="18" font-weight="400" fill="#ece8e1">6, 6, 8, 10, 6  (median 6)</text>
+  <text x="800" y="202" font-size="18" font-weight="400" fill="#ece8e1">median 0.21</text>
+  <text x="1040" y="202" font-size="18" font-weight="400" fill="#ece8e1">median 7.0</text>
+  <rect x="40" y="250" width="1120" height="84" rx="14" fill="#1c1a17"/>
+  <text x="60" y="302" font-size="19" font-weight="700" fill="#f0883e">send again, nothing saved</text>
+  <text x="330" y="302" font-size="18" font-weight="400" fill="#ece8e1">5 of 5</text>
+  <text x="520" y="302" font-size="18" font-weight="400" fill="#ece8e1">10, 9, 6, 8, 7  (median 8)</text>
+  <text x="800" y="302" font-size="18" font-weight="400" fill="#ece8e1">median 0.24</text>
+  <text x="1040" y="302" font-size="18" font-weight="400" fill="#ece8e1">median 7.5</text>
+  <rect x="40" y="380" width="1120" height="150" rx="14" fill="#1c1a17"/>
+  <text x="600" y="420" font-size="19" font-weight="700" fill="#ece8e1" text-anchor="middle">The ranges overlap. Five trials cannot show that resume saves anything.</text>
+  <text x="600" y="458" font-size="17" font-weight="400" fill="#aca69d" text-anchor="middle">On this task the progress is in the files, which a resent message also sees.</text>
+  <text x="600" y="490" font-size="17" font-weight="400" fill="#aca69d" text-anchor="middle">Resume should matter more when the progress lives only in the conversation. Not tried.</text>
+</svg>
