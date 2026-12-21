@@ -32,6 +32,7 @@ Each article is the whole episode in writing, with diagrams, code, real run resu
 | 8 | A cost ceiling that holds (16 real runs, none over its cap) | Hold the worst case before each call, settle with the real usage, refuse past the daily cap | [article](articles/ep08-cost-ceiling.md) | [ep08](ep08/) | [YouTube](https://youtu.be/oFl6F9xF-to) |
 | 9 | A release gate that runs the agent many times (3 of 5 versions blocked) | A task passes only if all k trials pass, judged by effects | [article](articles/ep09-release-gate.md) | [ep09](ep09/) | [YouTube](https://youtu.be/QGHPsMmW2-E) |
 | 10 | Failure handling: kill the engine, then go on (resume 5 of 5, resend 5 of 5) | Three limits, a checkpoint after every step, an interrupted session that can be resumed | [article](articles/ep10-failure-handling.md) | [ep10](ep10/) | [YouTube](https://youtu.be/vmc4x8lSEPQ) |
+| 11 | Human approval without a terminal (15 real runs: approve 5 of 5 done, refuse 0 of 5, silence 0 of 5) | Write the request down, ask the owner, wait; time up means no; the answer is tied to one request, one owner and one call | [article](articles/ep11-approvals.md) | [ep11](ep11/) | [YouTube](https://youtu.be/2NXTV025O0g) |
 
 ## Design documents (v1.2)
 

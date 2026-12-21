@@ -671,3 +671,53 @@ for i, (t, s) in enumerate(items):
     d.box(40 + (i % 2) * 570, 110 + (i // 2) * 190, 550, 160, t, s, kind="accent" if i == 0 else "plain", title_size=21, sub_size=16)
 d.panel(40, 480, 1120, 1)
 save(d, "ep10-open")
+
+
+# ---------------------------------------------------------------- episode 11
+d = Diagram(1200, 640)
+d.title(40, 50, "An approval, from the engine to the phone and back")
+d.note(40, 80, "Orange: the path of one request. The wait is in the service, not in the engine.", 17)
+d.box(40, 150, 200, 110, "Engine", "wants to run a tool;\nthe policy says: ask", kind="dark", title_size=22, sub_size=15)
+d.panel(300, 120, 440, 330, "agentd (the service)")
+d.box(325, 175, 390, 66, "1. Write the request", "id, owner, session, call hash, expires", kind="accent", title_size=19, sub_size=15)
+d.box(325, 256, 390, 66, "2. Tell the owner", "a notify hook (nothing wired here)", kind="plain", title_size=19, sub_size=15)
+d.box(325, 337, 390, 66, "3. Wait for yes, no or the clock", "300 s, then: no", kind="plain", title_size=19, sub_size=15)
+d.arrow([(246, 205), (319, 205)], color="accent")
+d.box(800, 150, 360, 110, "Phone page /approve", "GET /approvals: the real call\nPOST /approvals/<id>: allow or deny", kind="main", title_size=20, sub_size=15)
+d.arrow([(721, 290), (794, 205)], color="accent", both=True)
+d.box(800, 300, 360, 150, "Four checks on the answer", "the owner of the session?\nstill before expires_at?\nnot answered before?\nthe same call hash as shown?", kind="plain", title_size=20, sub_size=15)
+d.arrow([(980, 266), (980, 294)], color="accent")
+d.panel(40, 490, 1120, 110)
+d.text(600, 530, "Allowed: the tool runs. Denied, or the time runs out: the model is told it was refused.", 18, INK, 700, "middle")
+d.text(600, 566, "Every request and every answer is a line in the audit log. The command itself never is.", 17, GREY, 400, "middle")
+save(d, "ep11-flow")
+
+d = Diagram(1200, 560)
+d.title(40, 50, "Three ways a request ends: 15 real runs")
+d.note(40, 80, "DeepSeek flash, the tax-rate task, edit of config.py needs approval. The person is a script that looks for 3 s.", 17)
+cols = [("", 60), ("task done", 330), ("requests", 520), ("what happened", 700), ("median cost", 1040)]
+for t, x in cols:
+    d.text(x, 125, t, 17, GREY, 700)
+rows = [("approve", "5 of 5", "19, all allowed", "5 config edits, 14 shell commands", "0.24 cents"),
+        ("deny", "0 of 5", "16, all denied", "asked once for the edit, no detour", "0.38 cents"),
+        ("silence", "0 of 5", "8, all expired", "each waited the full 20 s", "0.13 cents")]
+for i, r in enumerate(rows):
+    y = 145 + i * 96
+    d.panel(40, y, 1120, 80)
+    for j, ((_, x), c) in enumerate(zip(cols, r)):
+        d.text(x if j else 60, y + 49, c, 19 if j == 0 else 17, ACCENT if j == 0 else INK, 700 if j == 0 else 400)
+d.panel(40, 445, 1120, 90)
+d.text(600, 485, "In 2 of the 5 denied runs the tests had already been changed to 8%. A refusal in the middle leaves half-done work.", 17, INK, 700, "middle")
+d.text(600, 518, "The person here is a script: no real reaction time, no wrong taps. One model, one task.", 17, GREY, 400, "middle")
+save(d, "ep11-results")
+
+d = Diagram(1200, 520)
+d.title(40, 50, "Still open after episode 11")
+items = [("Nobody else can approve", "the owner of the session approves their\nown request; no 'a different person' rule"),
+         ("No push, no login of its own", "the phone page asks for your token and\nyou refresh it; notify is a hook with no transport"),
+         ("Approval fatigue", "3 to 5 taps for one 8% change, mostly ls and grep;\nthe fix is rules for read-only commands"),
+         ("A script, not a person", "reaction time and wrong taps were not\nmeasured; 5 trials per arm, one model")]
+for i, (t, s) in enumerate(items):
+    d.box(40 + (i % 2) * 570, 110 + (i // 2) * 190, 550, 160, t, s, kind="accent" if i == 2 else "plain", title_size=21, sub_size=16)
+d.panel(40, 480, 1120, 1)
+save(d, "ep11-open")

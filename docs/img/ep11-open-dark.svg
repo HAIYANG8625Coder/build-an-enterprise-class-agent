@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ece8e1"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0883e"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6f6a63"/></marker></defs>
+  <rect width="1200" height="520" fill="#0d1117"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#ece8e1">Still open after episode 11</text>
+  <rect x="40" y="110" width="550" height="160" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="315" y="173.5" font-size="21" font-weight="700" fill="#f0883e" text-anchor="middle">Nobody else can approve</text>
+  <text x="315" y="204.8" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">the owner of the session approves their</text>
+  <text x="315" y="225.6" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">own request; no 'a different person' rule</text>
+  <rect x="610" y="110" width="550" height="160" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="885" y="173.5" font-size="21" font-weight="700" fill="#f0883e" text-anchor="middle">No push, no login of its own</text>
+  <text x="885" y="204.8" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">the phone page asks for your token and</text>
+  <text x="885" y="225.6" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">you refresh it; notify is a hook with no transport</text>
+  <rect x="34" y="294" width="562" height="172" rx="12" fill="#6b4024"/>
+  <rect x="40" y="300" width="550" height="160" rx="9" fill="#3d2616" stroke="#f0883e" stroke-width="2.5"/>
+  <text x="315" y="363.5" font-size="21" font-weight="700" fill="#f0883e" text-anchor="middle">Approval fatigue</text>
+  <text x="315" y="394.8" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">3 to 5 taps for one 8% change, mostly ls and grep;</text>
+  <text x="315" y="415.6" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">the fix is rules for read-only commands</text>
+  <rect x="610" y="300" width="550" height="160" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="885" y="363.5" font-size="21" font-weight="700" fill="#f0883e" text-anchor="middle">A script, not a person</text>
+  <text x="885" y="394.8" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">reaction time and wrong taps were not</text>
+  <text x="885" y="415.6" font-size="16" font-weight="400" fill="#aca69d" text-anchor="middle">measured; 5 trials per arm, one model</text>
+  <rect x="40" y="480" width="1120" height="1" rx="14" fill="#1c1a17"/>
+</svg>
