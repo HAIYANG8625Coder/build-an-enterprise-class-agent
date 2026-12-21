@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1f1f"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4600b"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a49c"/></marker></defs>
+  <rect width="1200" height="560" fill="#ffffff"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#1f1f1f">Real runs through the whole stack: 10 trials</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8a8a8a">DeepSeek flash, Colima on a Mac, the tax-rate task over HTTP, judged inside the container by the files.</text>
+  <text x="60" y="125" font-size="17" font-weight="700" fill="#6b6b6b"></text>
+  <text x="400" y="125" font-size="17" font-weight="700" fill="#6b6b6b">task done</text>
+  <text x="560" y="125" font-size="17" font-weight="700" fill="#6b6b6b">time</text>
+  <text x="800" y="125" font-size="17" font-weight="700" fill="#6b6b6b">calls</text>
+  <text x="960" y="125" font-size="17" font-weight="700" fill="#6b6b6b">extra</text>
+  <rect x="40" y="150" width="1120" height="84" rx="14" fill="#f0ede6"/>
+  <text x="60" y="202" font-size="19" font-weight="700" fill="#d4600b">5 fresh trials</text>
+  <text x="400" y="202" font-size="17" font-weight="400" fill="#1f1f1f">5 of 5</text>
+  <text x="560" y="202" font-size="17" font-weight="400" fill="#1f1f1f">4.4 to 6.0 s</text>
+  <text x="800" y="202" font-size="17" font-weight="400" fill="#1f1f1f">10 to 16</text>
+  <text x="960" y="202" font-size="17" font-weight="400" fill="#1f1f1f">median 5.2 s</text>
+  <rect x="40" y="250" width="1120" height="84" rx="14" fill="#f0ede6"/>
+  <text x="60" y="302" font-size="19" font-weight="700" fill="#d4600b">container killed 2.5 s in</text>
+  <text x="400" y="302" font-size="17" font-weight="400" fill="#1f1f1f">5 of 5</text>
+  <text x="560" y="302" font-size="17" font-weight="400" fill="#1f1f1f">resume median 5.9 s</text>
+  <text x="800" y="302" font-size="17" font-weight="400" fill="#1f1f1f">back up: 5 of 5</text>
+  <text x="960" y="302" font-size="17" font-weight="400" fill="#1f1f1f">state: interrupted</text>
+  <rect x="40" y="380" width="1120" height="150" rx="14" fill="#f0ede6"/>
+  <text x="600" y="420" font-size="18" font-weight="700" fill="#1f1f1f" text-anchor="middle">26 tests start the whole stack; 13 protections switched off one at a time: 13 of 13 caught.</text>
+  <text x="600" y="458" font-size="17" font-weight="400" fill="#6b6b6b" text-anchor="middle">Cost per run was not measured. Five trials per row, one model, one task.</text>
+  <text x="600" y="490" font-size="17" font-weight="400" fill="#6b6b6b" text-anchor="middle">Colima is a Linux virtual machine on a Mac, not a real Linux server.</text>
+</svg>

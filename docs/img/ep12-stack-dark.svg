@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ece8e1"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0883e"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6f6a63"/></marker></defs>
+  <rect width="1200" height="660" fill="#0d1117"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#ece8e1">Episode 12: three containers, two networks</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8f8a82">Orange: the path of one message. The inner network has no way out; only egress is on both.</text>
+  <rect x="40" y="170" width="190" height="110" rx="9" fill="#ece8e1" stroke="#ece8e1" stroke-width="0"/>
+  <text x="135" y="219.8" font-size="24" font-weight="700" fill="#2a2723" text-anchor="middle">Mac</text>
+  <text x="135" y="255" font-size="16" font-weight="400" fill="#5b5751" text-anchor="middle">127.0.0.1:8700</text>
+  <rect x="284" y="164" width="212" height="122" rx="12" fill="#6b4024"/>
+  <rect x="290" y="170" width="200" height="110" rx="9" fill="#3d2616" stroke="#f0883e" stroke-width="2.5"/>
+  <text x="390" y="210.1" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">gate</text>
+  <text x="390" y="242.7" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">front door:</text>
+  <text x="390" y="262.2" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">passes bytes only</text>
+  <path d="M236,225 L284,225" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <rect x="560" y="120" width="600" height="330" rx="14" fill="#1c1a17"/>
+  <text x="860" y="158" font-size="17" font-weight="700" fill="#ece8e1" text-anchor="middle">inner network (internal: true, no route out)</text>
+  <rect x="585" y="175" width="350" height="150" rx="10" fill="#2a2723" stroke="#ece8e1" stroke-width="2.5"/>
+  <text x="760" y="215.6" font-size="22" font-weight="700" fill="#ece8e1" text-anchor="middle">agentd</text>
+  <text x="760" y="248.2" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">service + key proxy + engine</text>
+  <text x="760" y="267.7" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">root, 5 capabilities, read-only</text>
+  <text x="760" y="287.2" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">engine and commands: one</text>
+  <text x="760" y="306.7" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">Linux user per person, 0 capabilities</text>
+  <rect x="959" y="169" width="182" height="162" rx="12" fill="#6b4024"/>
+  <rect x="965" y="175" width="170" height="150" rx="9" fill="#3d2616" stroke="#f0883e" stroke-width="2.5"/>
+  <text x="1050" y="225.35" font-size="22" font-weight="700" fill="#f0883e" text-anchor="middle">egress</text>
+  <text x="1050" y="257.95" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">allows only</text>
+  <text x="1050" y="277.45" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">api.deepseek.com:443</text>
+  <text x="1050" y="296.95" font-size="15" font-weight="400" fill="#aca69d" text-anchor="middle">(82 lines, stdlib)</text>
+  <path d="M496,225 L579,225" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <path d="M941,250 L959,250" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <rect x="585" y="365" width="350" height="70" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="760" y="394" font-size="17" font-weight="700" fill="#f0883e" text-anchor="middle">volume</text>
+  <text x="760" y="420.1" font-size="14" font-weight="400" fill="#aca69d" text-anchor="middle">tenants, database, audit log</text>
+  <path d="M760,331 L760,359" fill="none" stroke="#6f6a63" stroke-width="2" stroke-dasharray="10 7" marker-end="url(#agrey)" marker-start="url(#agrey)"/>
+  <rect x="965" y="500" width="195" height="80" rx="9" fill="#2a2723" stroke="#4a4640" stroke-width="1.5"/>
+  <text x="1062.5" y="534.3" font-size="18" font-weight="700" fill="#f0883e" text-anchor="middle">api.deepseek.com</text>
+  <text x="1062.5" y="561.7" font-size="14" font-weight="400" fill="#aca69d" text-anchor="middle">443; any other host: 403</text>
+  <path d="M1050,331 L1050,494" fill="none" stroke="#f0883e" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <rect x="40" y="490" width="860" height="130" rx="14" fill="#1c1a17"/>
+  <text x="60" y="528" font-size="17" font-weight="700" fill="#ece8e1">All three: read-only root, cap_drop ALL, no-new-privileges, process limits.</text>
+  <text x="60" y="560" font-size="17" font-weight="400" fill="#aca69d">gate and egress run as user 10001. The key lives only in agentd's environment (.env, not in git).</text>
+  <text x="60" y="592" font-size="17" font-weight="400" fill="#aca69d">Why a gate: a network with no way out cannot publish a port to the Mac (tested).</text>
+</svg>

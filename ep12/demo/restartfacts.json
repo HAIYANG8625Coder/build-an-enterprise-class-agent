@@ -1,0 +1,9 @@
+{
+ "trials": 5,
+ "passed": 5,
+ "came_back": 5,
+ "state_after_restart": [
+  "interrupted"
+ ],
+ "resume_seconds_median": 5.9
+}

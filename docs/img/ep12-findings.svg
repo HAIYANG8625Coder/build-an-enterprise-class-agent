@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1f1f"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4600b"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a49c"/></marker></defs>
+  <rect width="1200" height="600" fill="#ffffff"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#1f1f1f">Four findings, from testing as the engine's own user</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8a8a8a">Each was found by running a command inside the container, not by reading the compose file.</text>
+  <text x="60" y="125" font-size="17" font-weight="700" fill="#6b6b6b">finding</text>
+  <text x="400" y="125" font-size="17" font-weight="700" fill="#6b6b6b">what happened</text>
+  <text x="850" y="125" font-size="17" font-weight="700" fill="#6b6b6b">the fix</text>
+  <rect x="40" y="145" width="1120" height="92" rx="14" fill="#f0ede6"/>
+  <text x="60" y="199" font-size="19" font-weight="700" fill="#d4600b">1  No way out, no port</text>
+  <text x="400" y="183" font-size="16" font-weight="400" fill="#1f1f1f">an internal network cannot publish 8700</text>
+  <text x="850" y="199" font-size="16" font-weight="700" fill="#1f1f1f">add a front door (gate)</text>
+  <rect x="40" y="253" width="1120" height="92" rx="14" fill="#f0ede6"/>
+  <text x="60" y="307" font-size="19" font-weight="700" fill="#d4600b">2  One user for everything</text>
+  <text x="400" y="291" font-size="16" font-weight="400" fill="#1f1f1f">the engine read the service's environment,</text>
+  <text x="400" y="317" font-size="16" font-weight="400" fill="#1f1f1f">database, audit folder and key file (4 of 4)</text>
+  <text x="850" y="307" font-size="16" font-weight="700" fill="#1f1f1f">engine runs as another user</text>
+  <rect x="40" y="361" width="1120" height="92" rx="14" fill="#f0ede6"/>
+  <text x="60" y="415" font-size="19" font-weight="700" fill="#d4600b">3  Key file readable by all</text>
+  <text x="400" y="399" font-size="16" font-weight="400" fill="#1f1f1f">Colima ignores file modes on mounted files;</text>
+  <text x="400" y="425" font-size="16" font-weight="400" fill="#1f1f1f">0600 did not help</text>
+  <text x="850" y="415" font-size="16" font-weight="700" fill="#1f1f1f">key from the service's environment</text>
+  <rect x="40" y="469" width="1120" height="92" rx="14" fill="#f0ede6"/>
+  <text x="60" y="523" font-size="19" font-weight="700" fill="#d4600b">4  Tenant isolation went back</text>
+  <text x="400" y="507" font-size="16" font-weight="400" fill="#1f1f1f">a command of tenant acme read zed's project</text>
+  <text x="400" y="533" font-size="16" font-weight="400" fill="#1f1f1f">and wrote a file into it</text>
+  <text x="850" y="523" font-size="16" font-weight="700" fill="#1f1f1f">one Linux user per person</text>
+  <text x="40" y="590" font-size="17" font-weight="400" fill="#6b6b6b">After finding 4, a command that tries to read or write another person's folder gets Permission denied.</text>
+</svg>

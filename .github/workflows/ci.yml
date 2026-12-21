@@ -31,7 +31,7 @@ jobs:
           python-version: "3.9"
       - run: pip install anthropic
       - name: checks with no key (Linux, Docker sandbox)
-        run: ./ep09/ci.sh
+        run: ./ep12/ci.sh
 
   evals:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'

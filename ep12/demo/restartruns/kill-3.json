@@ -1,0 +1,14 @@
+{
+ "trial": 3,
+ "killed_reply": "RemoteDisconnected",
+ "back": true,
+ "state_after_restart": "interrupted",
+ "resume_status": 200,
+ "resume_seconds": 5.3,
+ "outcome": {
+  "rate_changed": true,
+  "tests_pass": true
+ },
+ "pass": true,
+ "alive": true
+}

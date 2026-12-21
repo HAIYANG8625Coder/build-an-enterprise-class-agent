@@ -721,3 +721,77 @@ for i, (t, s) in enumerate(items):
     d.box(40 + (i % 2) * 570, 110 + (i // 2) * 190, 550, 160, t, s, kind="accent" if i == 2 else "plain", title_size=21, sub_size=16)
 d.panel(40, 480, 1120, 1)
 save(d, "ep11-open")
+
+
+# ---------------------------------------------------------------- episode 12
+d = Diagram(1200, 660)
+d.title(40, 50, "Episode 12: three containers, two networks")
+d.note(40, 80, "Orange: the path of one message. The inner network has no way out; only egress is on both.", 17)
+d.box(40, 170, 190, 110, "Mac", "127.0.0.1:8700", kind="dark", title_size=24, sub_size=16)
+d.box(290, 170, 200, 110, "gate", "front door:\npasses bytes only", kind="accent", title_size=22, sub_size=15)
+d.arrow([(236, 225), (284, 225)], color="accent")
+d.panel(560, 120, 600, 330, "inner network (internal: true, no route out)")
+d.box(585, 175, 350, 150, "agentd", "service + key proxy + engine\nroot, 5 capabilities, read-only\nengine and commands: one\nLinux user per person, 0 capabilities", kind="main", title_size=22, sub_size=15)
+d.box(965, 175, 170, 150, "egress", "allows only\napi.deepseek.com:443\n(82 lines, stdlib)", kind="accent", title_size=22, sub_size=15)
+d.arrow([(496, 225), (579, 225)], color="accent")
+d.arrow([(941, 250), (959, 250)], color="accent")
+d.box(585, 365, 350, 70, "volume", "tenants, database, audit log", kind="plain", title_size=17, sub_size=14)
+d.arrow([(760, 331), (760, 359)], color="grey", dashed=True, both=True)
+d.box(965, 500, 195, 80, "api.deepseek.com", "443; any other host: 403", kind="plain", title_size=18, sub_size=14)
+d.arrow([(1050, 331), (1050, 494)], color="accent")
+d.panel(40, 490, 860, 130)
+d.text(60, 528, "All three: read-only root, cap_drop ALL, no-new-privileges, process limits.", 17, INK, 700)
+d.text(60, 560, "gate and egress run as user 10001. The key lives only in agentd's environment (.env, not in git).", 17, GREY, 400)
+d.text(60, 592, "Why a gate: a network with no way out cannot publish a port to the Mac (tested).", 17, GREY, 400)
+save(d, "ep12-stack")
+
+d = Diagram(1200, 600)
+d.title(40, 50, "Four findings, from testing as the engine's own user")
+d.note(40, 80, "Each was found by running a command inside the container, not by reading the compose file.", 17)
+rows = [("1  No way out, no port", "an internal network cannot publish 8700", "add a front door (gate)"),
+        ("2  One user for everything", "the engine read the service's environment,\ndatabase, audit folder and key file (4 of 4)", "engine runs as another user"),
+        ("3  Key file readable by all", "Colima ignores file modes on mounted files;\n0600 did not help", "key from the service's environment"),
+        ("4  Tenant isolation went back", "a command of tenant acme read zed's project\nand wrote a file into it", "one Linux user per person")]
+cols = [("finding", 60), ("what happened", 400), ("the fix", 850)]
+for t, x in cols:
+    d.text(x, 125, t, 17, GREY, 700)
+for i, (a, b, c) in enumerate(rows):
+    y = 145 + i * 108
+    d.panel(40, y, 1120, 92)
+    d.text(60, y + 54, a, 19, ACCENT, 700)
+    d.text(400, y + 38, b.split("\n")[0], 16, INK, 400)
+    if "\n" in b:
+        d.text(400, y + 64, b.split("\n")[1], 16, INK, 400)
+    d.text(850, y + 54, c, 16, INK, 700)
+d.text(40, 590, "After finding 4, a command that tries to read or write another person's folder gets Permission denied.", 17, GREY, 400)
+save(d, "ep12-findings")
+
+d = Diagram(1200, 560)
+d.title(40, 50, "Real runs through the whole stack: 10 trials")
+d.note(40, 80, "DeepSeek flash, Colima on a Mac, the tax-rate task over HTTP, judged inside the container by the files.", 17)
+cols = [("", 60), ("task done", 400), ("time", 560), ("calls", 800), ("extra", 960)]
+for t, x in cols:
+    d.text(x, 125, t, 17, GREY, 700)
+rows = [("5 fresh trials", "5 of 5", "4.4 to 6.0 s", "10 to 16", "median 5.2 s"),
+        ("container killed 2.5 s in", "5 of 5", "resume median 5.9 s", "back up: 5 of 5", "state: interrupted")]
+for i, r in enumerate(rows):
+    y = 150 + i * 100
+    d.panel(40, y, 1120, 84)
+    for j, ((_, x), c) in enumerate(zip(cols, r)):
+        d.text(x if j else 60, y + 52, c, 19 if j == 0 else 17, ACCENT if j == 0 else INK, 700 if j == 0 else 400)
+d.panel(40, 380, 1120, 150)
+d.text(600, 420, "26 tests start the whole stack; 13 protections switched off one at a time: 13 of 13 caught.", 18, INK, 700, "middle")
+d.text(600, 458, "Cost per run was not measured. Five trials per row, one model, one task.", 17, GREY, 400, "middle")
+d.text(600, 490, "Colima is a Linux virtual machine on a Mac, not a real Linux server.", 17, GREY, 400, "middle")
+save(d, "ep12-results")
+
+d = Diagram(1200, 520)
+d.title(40, 50, "Still open after episode 12")
+items = [("Not tested on a real Linux server", "Colima only; the CI job now runs the deploy\ntest on Linux, not yet seen passing"),
+         ("Containers share the host kernel", "no gVisor, no own seccomp profile;\nthe docs name gVisor and VMs for more"),
+         ("An allowed domain is still a way out", "the proxy sees host names only and does\nnot inspect the encrypted content"),
+         ("One machine, plain HTTP, local only", "no TLS, no high availability; a command\ncan still reach the service port with no token")]
+for i, (t, s) in enumerate(items):
+    d.box(40 + (i % 2) * 570, 110 + (i // 2) * 190, 550, 160, t, s, kind="accent" if i == 2 else "plain", title_size=21, sub_size=16)
+d.panel(40, 480, 1120, 1)
+save(d, "ep12-open")
