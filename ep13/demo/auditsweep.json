@@ -1,0 +1,1 @@
+{"events": 1147, "deleted_events": 573, "intact": true, "by_hand": {"ok": false, "broken_at": 1, "why": "a line is missing or out of order"}, "sweep": {"days_deleted": ["2025-01-01"], "ok": true, "checked": 1147}}

@@ -1,0 +1,66 @@
+# Episode 13: the whole system (episode 12 plus retention). Three containers, two networks.
+#   inner  internal network: no route to the internet, nobody can publish a port from it
+#   outer  the only network with a way out; only the egress proxy is on it (and the front door, for the host's port)
+name: agentd
+x-hardened: &hardened
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  pids_limit: 256
+  restart: unless-stopped
+networks:
+  inner: {internal: true}
+  outer: {}
+volumes:
+  home: {}
+services:
+  agentd:
+    <<: *hardened
+    build: .
+    image: agentd:ep13
+    networks: [inner]
+    # root, with five capabilities and nothing else. SETUID and SETGID start the engine and every command as the tenant's own
+    # user; CHOWN, FOWNER and DAC_OVERRIDE let the service look after those users' folders. A child starts with none.
+    user: "0:0"
+    cap_add: [SETUID, SETGID, CHOWN, FOWNER, DAC_OVERRIDE]
+    environment:
+      PROVISION_POLICY: /app/config/policy.deploy.json
+      AGENTD_RUN_AS: "20000"
+      AGENTD_HOME: /var/lib/agentd
+      AGENTD_HOST: 0.0.0.0
+      AGENTD_SANDBOX: none
+      MODEL_NAME: ${MODEL_NAME:-deepseek-flash}
+      MODEL_URL: ${MODEL_URL:-https://api.deepseek.com/anthropic}
+      MODEL_KEY: ${MODEL_KEY:?set MODEL_KEY in the shell or in a .env file that is not in git}
+      AGENTD_SWEEP_SECONDS: ${AGENTD_SWEEP_SECONDS:-86400}
+      RETENTION_SESSIONS_DAYS: ${RETENTION_SESSIONS_DAYS:-30}
+      RETENTION_REQUEST_DAYS: ${RETENTION_REQUEST_DAYS:-7}
+      RETENTION_AUDIT_DAYS: ${RETENTION_AUDIT_DAYS:-365}
+      RETENTION_SPEND_DAYS: ${RETENTION_SPEND_DAYS:-400}
+      RETENTION_REDACT_IDLE_MINUTES: ${RETENTION_REDACT_IDLE_MINUTES:-60}
+      HTTPS_PROXY: http://egress:3128
+      NO_PROXY: 127.0.0.1,localhost
+    volumes: [home:/var/lib/agentd]
+    tmpfs: ["/tmp:rw,noexec,nosuid,size=64m,mode=1777"]
+    mem_limit: 1g
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8700/health', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 6
+  egress:
+    <<: *hardened
+    image: agentd:ep13
+    user: "10001:10001"
+    command: ["python3", "egress/proxy.py"]
+    networks: [inner, outer]
+    environment: {EGRESS_ALLOW: "${EGRESS_ALLOW:-api.deepseek.com:443}"}
+  gate:
+    <<: *hardened
+    image: agentd:ep13
+    user: "10001:10001"
+    command: ["python3", "egress/gate.py"]
+    networks: [inner, outer]
+    ports: ["127.0.0.1:${AGENTD_PUBLISH:-8700}:8700"]
+    depends_on:
+      agentd: {condition: service_healthy}

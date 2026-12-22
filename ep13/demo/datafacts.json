@@ -1,0 +1,18 @@
+{
+ "trials": 5,
+ "task_ok": 5,
+ "reply_printed_value": 0,
+ "secret_only_in_conversation_file": 5,
+ "secret_after_sweep": 0,
+ "audit_chain_ok_after": 5,
+ "session_went_on": 5,
+ "follow_printed_value": 0,
+ "project_env_kept": 5,
+ "secrets_redacted": [
+  2,
+  2,
+  2,
+  2,
+  2
+ ]
+}

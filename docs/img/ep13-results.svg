@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1f1f"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4600b"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a49c"/></marker></defs>
+  <rect width="1200" height="600" fill="#ffffff"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#1f1f1f">Real runs, 5 trials: the sweep on a real conversation</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8a8a8a">DeepSeek flash through the compose stack; the idle conversation is aged 2 hours, then swept.</text>
+  <text x="60" y="125" font-size="17" font-weight="700" fill="#6b6b6b">check</text>
+  <text x="700" y="125" font-size="17" font-weight="700" fill="#6b6b6b">result</text>
+  <rect x="40" y="140" width="1120" height="48" rx="14" fill="#f0ede6"/>
+  <text x="60" y="171" font-size="17" font-weight="700" fill="#1f1f1f">task done, reply printed the value</text>
+  <text x="700" y="171" font-size="17" font-weight="400" fill="#1f1f1f">5 of 5 done, 0 printed it</text>
+  <rect x="40" y="198" width="1120" height="48" rx="14" fill="#f0ede6"/>
+  <text x="60" y="229" font-size="17" font-weight="700" fill="#1f1f1f">secret only in the conversation file</text>
+  <text x="700" y="229" font-size="17" font-weight="400" fill="#1f1f1f">5 of 5 (not in the audit log, not in the database)</text>
+  <rect x="40" y="256" width="1120" height="48" rx="14" fill="#f0ede6"/>
+  <text x="60" y="287" font-size="17" font-weight="700" fill="#1f1f1f">values redacted by the sweep</text>
+  <text x="700" y="287" font-size="17" font-weight="400" fill="#1f1f1f">2 in each run (the key and the password)</text>
+  <rect x="40" y="314" width="1120" height="48" rx="14" fill="#f0ede6"/>
+  <text x="60" y="345" font-size="17" font-weight="700" fill="#1f1f1f">secret still in the file after the sweep</text>
+  <text x="700" y="345" font-size="17" font-weight="400" fill="#1f1f1f">0 of 5</text>
+  <rect x="40" y="372" width="1120" height="48" rx="14" fill="#f0ede6"/>
+  <text x="60" y="403" font-size="17" font-weight="700" fill="#1f1f1f">audit chain verifies afterwards</text>
+  <text x="700" y="403" font-size="17" font-weight="400" fill="#1f1f1f">5 of 5</text>
+  <rect x="40" y="430" width="1120" height="48" rx="14" fill="#f0ede6"/>
+  <text x="60" y="461" font-size="17" font-weight="700" fill="#1f1f1f">project .env untouched; conversation goes on</text>
+  <text x="700" y="461" font-size="17" font-weight="400" fill="#1f1f1f">5 of 5 and 5 of 5, no value printed after</text>
+  <rect x="40" y="500" width="1120" height="80" rx="14" fill="#f0ede6"/>
+  <text x="600" y="535" font-size="17" font-weight="700" fill="#1f1f1f" text-anchor="middle">The first 5 runs were void: I created the .env as root and the engine's user could not read it.</text>
+  <text x="600" y="565" font-size="17" font-weight="400" fill="#6b6b6b" text-anchor="middle">31 tests, 18 protections switched off one at a time: 18 of 18 caught after one added test.</text>
+</svg>

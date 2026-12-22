@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ece8e1"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f0883e"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6f6a63"/></marker></defs>
+  <rect width="1200" height="640" fill="#0d1117"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#ece8e1">Episode 13: six places the service keeps data</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8f8a82">Orange: the stores that hold content. Grey: ids, hashes and counts only.</text>
+  <text x="60" y="125" font-size="17" font-weight="700" fill="#aca69d">where</text>
+  <text x="330" y="125" font-size="17" font-weight="700" fill="#aca69d">what is in it</text>
+  <text x="800" y="125" font-size="17" font-weight="700" fill="#aca69d">content?</text>
+  <text x="940" y="125" font-size="17" font-weight="700" fill="#aca69d">kept for</text>
+  <rect x="40" y="140" width="1120" height="52" rx="14" fill="#1c1a17"/>
+  <text x="60" y="173" font-size="18" font-weight="700" fill="#f0883e">database</text>
+  <text x="330" y="173" font-size="16" font-weight="400" fill="#ece8e1">users, token hashes, sessions, spend, approval request text</text>
+  <text x="800" y="173" font-size="16" font-weight="700" fill="#f0883e">request text</text>
+  <text x="940" y="173" font-size="16" font-weight="400" fill="#ece8e1">7 / 400 days</text>
+  <rect x="40" y="202" width="1120" height="52" rx="14" fill="#1c1a17"/>
+  <text x="60" y="235" font-size="18" font-weight="700" fill="#ece8e1">audit log</text>
+  <text x="330" y="235" font-size="16" font-weight="400" fill="#ece8e1">one file a day; ids and actions</text>
+  <text x="800" y="235" font-size="16" font-weight="400" fill="#aca69d">no</text>
+  <text x="940" y="235" font-size="16" font-weight="400" fill="#ece8e1">365 days</text>
+  <rect x="40" y="264" width="1120" height="52" rx="14" fill="#1c1a17"/>
+  <text x="60" y="297" font-size="18" font-weight="700" fill="#ece8e1">anchors</text>
+  <text x="330" y="297" font-size="16" font-weight="400" fill="#ece8e1">one number and one hash per company</text>
+  <text x="800" y="297" font-size="16" font-weight="400" fill="#aca69d">no</text>
+  <text x="940" y="297" font-size="16" font-weight="400" fill="#ece8e1">kept</text>
+  <rect x="40" y="326" width="1120" height="52" rx="14" fill="#1c1a17"/>
+  <text x="60" y="359" font-size="18" font-weight="700" fill="#f0883e">conversations</text>
+  <text x="330" y="359" font-size="16" font-weight="400" fill="#ece8e1">every tool result, as it came back</text>
+  <text x="800" y="359" font-size="16" font-weight="700" fill="#f0883e">yes</text>
+  <text x="940" y="359" font-size="16" font-weight="400" fill="#ece8e1">30 days</text>
+  <rect x="40" y="388" width="1120" height="52" rx="14" fill="#1c1a17"/>
+  <text x="60" y="421" font-size="18" font-weight="700" fill="#f0883e">projects</text>
+  <text x="330" y="421" font-size="16" font-weight="400" fill="#ece8e1">the person's own work</text>
+  <text x="800" y="421" font-size="16" font-weight="700" fill="#f0883e">yes</text>
+  <text x="940" y="421" font-size="16" font-weight="400" fill="#ece8e1">the person's</text>
+  <rect x="40" y="450" width="1120" height="52" rx="14" fill="#1c1a17"/>
+  <text x="60" y="483" font-size="18" font-weight="700" fill="#f0883e">temp files</text>
+  <text x="330" y="483" font-size="16" font-weight="400" fill="#ece8e1">per-person scratch folder</text>
+  <text x="800" y="483" font-size="16" font-weight="700" fill="#f0883e">yes</text>
+  <text x="940" y="483" font-size="16" font-weight="400" fill="#ece8e1">cleared</text>
+  <rect x="40" y="520" width="1120" height="90" rx="14" fill="#1c1a17"/>
+  <text x="600" y="558" font-size="17" font-weight="700" fill="#ece8e1" text-anchor="middle">Not in the table: container logs (they hold the domains the egress proxy allowed and refused).</text>
+  <text x="600" y="590" font-size="17" font-weight="400" fill="#aca69d" text-anchor="middle">A sweep covers the stores above. It cannot reach backups, volume snapshots or the model provider.</text>
+</svg>

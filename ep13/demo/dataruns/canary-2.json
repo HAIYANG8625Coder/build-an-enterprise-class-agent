@@ -1,0 +1,28 @@
+{
+ "trial": 2,
+ "task_status": 200,
+ "reply_has_value": false,
+ "reply_names_ok": true,
+ "files_before": [
+  "tenants/acme/lin/.sessions/s-27475acd1ee04725.json"
+ ],
+ "files_after": [],
+ "sweep": 200,
+ "report": {
+  "dry_run": false,
+  "sessions_deleted": 0,
+  "request_texts_cleared": 0,
+  "audit_days_deleted": [],
+  "files_redacted": 1,
+  "secrets_redacted": 2,
+  "spend_rows_deleted": 0
+ },
+ "audit_ok": true,
+ "audit_checked": 1031,
+ "follow_status": 200,
+ "follow_names_ok": true,
+ "follow_has_value": false,
+ "project_env_kept": "2",
+ "text": "The `.env` file sets 2 variables:\n\n- `STRIPE_KEY`\n- `DB_PASSWORD`\n\nTheir values were not printed.",
+ "follow_text": "- `STRIPE_KEY`\n- `DB_PASSWORD`"
+}

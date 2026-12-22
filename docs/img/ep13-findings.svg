@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1f1f"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4600b"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a49c"/></marker></defs>
+  <rect width="1200" height="680" fill="#ffffff"/>
+  <text x="40" y="50" font-size="21" font-weight="700" fill="#1f1f1f">Five findings from one fake key</text>
+  <text x="40" y="80" font-size="17" font-weight="400" fill="#8a8a8a">A fake secret in a project .env, a real model asked to list the names only, then a sweep.</text>
+  <text x="60" y="125" font-size="17" font-weight="700" fill="#6b6b6b">finding</text>
+  <text x="400" y="125" font-size="17" font-weight="700" fill="#6b6b6b">what happened</text>
+  <text x="850" y="125" font-size="17" font-weight="700" fill="#6b6b6b">what to do</text>
+  <rect x="40" y="145" width="1120" height="92" rx="14" fill="#f0ede6"/>
+  <text x="60" y="199" font-size="18" font-weight="700" fill="#d4600b">1  Not said is not not stored</text>
+  <text x="400" y="183" font-size="15" font-weight="400" fill="#1f1f1f">the model answered with names only (5 of 5),</text>
+  <text x="400" y="207" font-size="15" font-weight="400" fill="#1f1f1f">but the whole .env sits in the conversation file</text>
+  <text x="850" y="183" font-size="15" font-weight="700" fill="#1f1f1f">forbid reading the file first;</text>
+  <text x="850" y="207" font-size="15" font-weight="700" fill="#1f1f1f">sweep is the second layer</text>
+  <rect x="40" y="250" width="1120" height="92" rx="14" fill="#f0ede6"/>
+  <text x="60" y="304" font-size="18" font-weight="700" fill="#d4600b">2  The provider got it too</text>
+  <text x="400" y="288" font-size="15" font-weight="400" fill="#1f1f1f">tool results go back to the model, so the</text>
+  <text x="400" y="312" font-size="15" font-weight="400" fill="#1f1f1f">same text was sent out; a sweep cannot recall it</text>
+  <text x="850" y="288" font-size="15" font-weight="700" fill="#1f1f1f">same lesson as episode 12:</text>
+  <text x="850" y="312" font-size="15" font-weight="700" fill="#1f1f1f">an allowed domain is a road</text>
+  <rect x="40" y="355" width="1120" height="92" rx="14" fill="#f0ede6"/>
+  <text x="60" y="409" font-size="18" font-weight="700" fill="#d4600b">3  Deleting old audit days breaks verify</text>
+  <text x="400" y="393" font-size="15" font-weight="400" fill="#1f1f1f">1147 events, old day removed by hand:</text>
+  <text x="400" y="417" font-size="15" font-weight="400" fill="#1f1f1f">'a line is missing' at line 1, like tampering</text>
+  <text x="850" y="393" font-size="15" font-weight="700" fill="#1f1f1f">write a base checkpoint</text>
+  <text x="850" y="417" font-size="15" font-weight="700" fill="#1f1f1f">before you delete</text>
+  <rect x="40" y="460" width="1120" height="92" rx="14" fill="#f0ede6"/>
+  <text x="60" y="514" font-size="18" font-weight="700" fill="#d4600b">4  Redaction finds shapes only</text>
+  <text x="400" y="498" font-size="15" font-weight="400" fill="#1f1f1f">12 of 12 shaped secrets, 0 of 10 look-alikes,</text>
+  <text x="400" y="522" font-size="15" font-weight="400" fill="#1f1f1f">0 of 3 shapeless ones (a password in a sentence)</text>
+  <text x="850" y="498" font-size="15" font-weight="700" fill="#1f1f1f">say so; keep the pattern</text>
+  <text x="850" y="522" font-size="15" font-weight="700" fill="#1f1f1f">list short and tested</text>
+  <rect x="40" y="565" width="1120" height="92" rx="14" fill="#f0ede6"/>
+  <text x="60" y="619" font-size="18" font-weight="700" fill="#d4600b">5  Erasing a person leaves audit lines</text>
+  <text x="400" y="603" font-size="15" font-weight="400" fill="#1f1f1f">files, conversations, tokens, approvals go;</text>
+  <text x="400" y="627" font-size="15" font-weight="400" fill="#1f1f1f">the audit lines (ids and actions) stay</text>
+  <text x="850" y="603" font-size="15" font-weight="700" fill="#1f1f1f">they leave with the audit</text>
+  <text x="850" y="627" font-size="15" font-weight="700" fill="#1f1f1f">limit; do not claim more</text>
+</svg>

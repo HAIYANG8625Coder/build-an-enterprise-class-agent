@@ -795,3 +795,83 @@ for i, (t, s) in enumerate(items):
     d.box(40 + (i % 2) * 570, 110 + (i // 2) * 190, 550, 160, t, s, kind="accent" if i == 2 else "plain", title_size=21, sub_size=16)
 d.panel(40, 480, 1120, 1)
 save(d, "ep12-open")
+
+
+# ---------------------------------------------------------------- episode 13
+d = Diagram(1200, 640)
+d.title(40, 50, "Episode 13: six places the service keeps data")
+d.note(40, 80, "Orange: the stores that hold content. Grey: ids, hashes and counts only.", 17)
+cols = [("where", 60), ("what is in it", 330), ("content?", 800), ("kept for", 940)]
+for t, x in cols:
+    d.text(x, 125, t, 17, GREY, 700)
+rows = [("database", "users, token hashes, sessions, spend, approval request text", "request text", "7 / 400 days", True),
+        ("audit log", "one file a day; ids and actions", "no", "365 days", False),
+        ("anchors", "one number and one hash per company", "no", "kept", False),
+        ("conversations", "every tool result, as it came back", "yes", "30 days", True),
+        ("projects", "the person's own work", "yes", "the person's", True),
+        ("temp files", "per-person scratch folder", "yes", "cleared", True)]
+for i, (a, b, c, e, hot) in enumerate(rows):
+    y = 140 + i * 62
+    d.panel(40, y, 1120, 52)
+    d.text(60, y + 33, a, 18, ACCENT if hot else INK, 700)
+    d.text(330, y + 33, b, 16, INK, 400)
+    d.text(800, y + 33, c, 16, ACCENT if hot else GREY, 700 if hot else 400)
+    d.text(940, y + 33, e, 16, INK, 400)
+d.panel(40, 520, 1120, 90)
+d.text(600, 558, "Not in the table: container logs (they hold the domains the egress proxy allowed and refused).", 17, INK, 700, "middle")
+d.text(600, 590, "A sweep covers the stores above. It cannot reach backups, volume snapshots or the model provider.", 17, GREY, 400, "middle")
+save(d, "ep13-stores")
+
+d = Diagram(1200, 680)
+d.title(40, 50, "Five findings from one fake key")
+d.note(40, 80, "A fake secret in a project .env, a real model asked to list the names only, then a sweep.", 17)
+cols = [("finding", 60), ("what happened", 400), ("what to do", 850)]
+for t, x in cols:
+    d.text(x, 125, t, 17, GREY, 700)
+rows = [("1  Not said is not not stored", "the model answered with names only (5 of 5),\nbut the whole .env sits in the conversation file", "forbid reading the file first;\nsweep is the second layer"),
+        ("2  The provider got it too", "tool results go back to the model, so the\nsame text was sent out; a sweep cannot recall it", "same lesson as episode 12:\nan allowed domain is a road"),
+        ("3  Deleting old audit days breaks verify", "1147 events, old day removed by hand:\n'a line is missing' at line 1, like tampering", "write a base checkpoint\nbefore you delete"),
+        ("4  Redaction finds shapes only", "12 of 12 shaped secrets, 0 of 10 look-alikes,\n0 of 3 shapeless ones (a password in a sentence)", "say so; keep the pattern\nlist short and tested"),
+        ("5  Erasing a person leaves audit lines", "files, conversations, tokens, approvals go;\nthe audit lines (ids and actions) stay", "they leave with the audit\nlimit; do not claim more")]
+for i, (a, b, c) in enumerate(rows):
+    y = 145 + i * 105
+    d.panel(40, y, 1120, 92)
+    d.text(60, y + 54, a, 18, ACCENT, 700)
+    d.text(400, y + 38, b.split("\n")[0], 15, INK, 400)
+    d.text(400, y + 62, b.split("\n")[1], 15, INK, 400)
+    d.text(850, y + 38, c.split("\n")[0], 15, INK, 700)
+    d.text(850, y + 62, c.split("\n")[1], 15, INK, 700)
+save(d, "ep13-findings")
+
+d = Diagram(1200, 600)
+d.title(40, 50, "Real runs, 5 trials: the sweep on a real conversation")
+d.note(40, 80, "DeepSeek flash through the compose stack; the idle conversation is aged 2 hours, then swept.", 17)
+cols = [("check", 60), ("result", 700)]
+for t, x in cols:
+    d.text(x, 125, t, 17, GREY, 700)
+rows = [("task done, reply printed the value", "5 of 5 done, 0 printed it"),
+        ("secret only in the conversation file", "5 of 5 (not in the audit log, not in the database)"),
+        ("values redacted by the sweep", "2 in each run (the key and the password)"),
+        ("secret still in the file after the sweep", "0 of 5"),
+        ("audit chain verifies afterwards", "5 of 5"),
+        ("project .env untouched; conversation goes on", "5 of 5 and 5 of 5, no value printed after")]
+for i, (a, b) in enumerate(rows):
+    y = 140 + i * 58
+    d.panel(40, y, 1120, 48)
+    d.text(60, y + 31, a, 17, INK, 700)
+    d.text(700, y + 31, b, 17, INK, 400)
+d.panel(40, 500, 1120, 80)
+d.text(600, 535, "The first 5 runs were void: I created the .env as root and the engine's user could not read it.", 17, INK, 700, "middle")
+d.text(600, 565, "31 tests, 18 protections switched off one at a time: 18 of 18 caught after one added test.", 17, GREY, 400, "middle")
+save(d, "ep13-results")
+
+d = Diagram(1200, 520)
+d.title(40, 50, "Still open after episode 13, and after the series")
+items = [("No encrypted storage", "plain files and file permissions; Claude Code's\nlocal transcripts are the same, per its docs"),
+         ("What already left", "the provider has every tool result; backups,\ncontainer logs and snapshots are outside the sweep"),
+         ("Not a real Linux server", "Colima only; no stronger boundary than a\nshared kernel, no TLS, no high availability"),
+         ("Not legal advice", "30 / 7 / 365 / 400 days are my choice;\nno GDPR or PDPA review")]
+for i, (t, s) in enumerate(items):
+    d.box(40 + (i % 2) * 570, 110 + (i // 2) * 190, 550, 160, t, s, kind="accent" if i == 1 else "plain", title_size=21, sub_size=16)
+d.panel(40, 480, 1120, 1)
+save(d, "ep13-open")

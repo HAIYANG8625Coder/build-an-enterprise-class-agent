@@ -1,0 +1,9 @@
+{
+ "secrets_in_corpus": 12,
+ "secrets_found": 12,
+ "lookalikes": 10,
+ "lookalikes_hit": 0,
+ "no_shape_secrets": 3,
+ "no_shape_found": 0,
+ "note": "corpus written by me after the patterns; real-world rates unknown"
+}
