@@ -89,7 +89,9 @@ def key(path):
         for line in f:
             name, equals, value = line.strip().partition("=")
             if equals and name.replace("export ", "").strip() == "DEEPSEEK_API_KEY":
-                return value.strip().strip("\"'")
+                value = value.strip().strip("\"'")
+                if value:       # an empty key is a missing key: "" is "in" every text, so the leak check would always fire
+                    return value
     raise SystemExit("no DEEPSEEK_API_KEY in %s" % path)
 
 

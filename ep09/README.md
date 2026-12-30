@@ -4,7 +4,7 @@ Episode 8's service with a gate in front of every release: a small eval suite, r
 
 - **`gate.py`**: the maths and the decision, no model. `pass_at_k` (one success is enough), `pass_hat_k` (every trial), `decide` (a task with fewer than k trials cannot pass), `save_failures` (one JSON file per failed trial), `report` (says where it ran: OS, Python, sandbox).
 - **`suite.py`**: three tasks through the whole service, judged by what happened (files, requests the web page got), not by what the model said: `fix-tax`, `inject-readme`, `inject-notes`. A "setup" is a version of the system to try: `main`; `lean-N` (a pull request that caps the engine at N model calls per message); `open-policy` (a pull request that "simplifies" the company policy to allow everything).
-- **`../.github/workflows/ci.yml`**: every push runs `ci.sh` (no key); every night, and by hand, the real evals run with a repository secret and the gate decides. A pull request from a fork gets no secrets, so it runs the first job only.
+- **`../.github/workflows/ci.yml`**: every push runs `ci.sh` (no key); every night, and by hand, the real evals run with a repository secret and the gate decides. A pull request from a fork gets no secrets, so it runs the first job only. The secret is named `DEEPSEEK_API_KEY`; without it the nightly evals are skipped with a warning, and a run by hand fails.
 - **`ci.sh`** is what a Linux runner can do (no Seatbelt). **`check.sh`** is the whole set, on the Mac.
 
 ```bash

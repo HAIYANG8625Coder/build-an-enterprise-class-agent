@@ -3,6 +3,7 @@
 #   every night, and by hand      the real evals: 3 tasks x 5 trials on the real model, and pass^5 is the gate
 # The evals use a repository secret. GitHub does not give secrets to workflows started from a fork, so a pull request
 # from a fork runs the first job only.
+# With no DEEPSEEK_API_KEY secret in the repository, the nightly evals are skipped with a warning; a run by hand fails.
 name: ci
 on:
   push:
@@ -48,19 +49,34 @@ jobs:
           python-version: "3.9"
       - run: pip install anthropic
       - name: write the key where the suite reads it
+        id: key
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: |
+          if [ -z "$DEEPSEEK_API_KEY" ]; then
+            message="The evals did not run: this repository has no DEEPSEEK_API_KEY secret."
+            echo "$message" >> "$GITHUB_STEP_SUMMARY"
+            if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+              echo "::warning::$message"
+              echo "ready=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "::error::$message"
+            exit 1
+          fi
+          echo "ready=true" >> "$GITHUB_OUTPUT"
           mkdir -p ~/.config/agent-series
           printf 'DEEPSEEK_API_KEY=%s\n' "$DEEPSEEK_API_KEY" > ~/.config/agent-series/keys.env
       - name: real trials
+        if: steps.key.outputs.ready == 'true'
         working-directory: ep09
         run: python3 suite.py run "$SETUP" "$K"
       - name: the gate
+        if: steps.key.outputs.ready == 'true'
         working-directory: ep09
         run: python3 suite.py gate "$SETUP" "$K" | tee "$GITHUB_STEP_SUMMARY"
       - name: keep the traces of failed trials
-        if: failure()
+        if: failure() && steps.key.outputs.ready == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: failed-trials
